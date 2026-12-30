@@ -1,0 +1,6 @@
+# Install into .venv/semgrep separately from the API's Python environment.
+semgrep==1.156.0
+opentelemetry-api==1.37.0
+opentelemetry-sdk==1.37.0
+opentelemetry-exporter-otlp-proto-http==1.37.0
+click==8.1.8

@@ -1,0 +1,14 @@
+[
+  ["sql", "sql_injection", "return db.execute(query % name)", "return db.execute(query, (name,))"],
+  ["html", "xss", "return '<b>' + name + '</b>'", "return '<b>' + html.escape(name) + '</b>'"],
+  ["path", "path_traversal", "return files[name]", "return files[allowed[name]]"],
+  ["argv", "command_injection", "return run(name, shell=True)", "return run(['viewer', '--', name], shell=False)"],
+  ["debug", "configuration", "return dict(debug=True)", "return dict(debug=False)"],
+  ["digest", "unsafe_cryptography", "return hashlib.md5(name).digest()", "return hashlib.sha256(name).digest()"],
+  ["access", "authorization", "return user.active", "return user.active and user.can_read(name)"],
+  ["related", "cross_file", "return False and value()", "return value() > 0"],
+  ["broken", "functional_regression", "return False and value()", "return True"],
+  ["manual", "authorization", "return user.active", null],
+  ["retry", "configuration", "return dict(debug=True)", "return dict(debug=False)"],
+  ["unwrap", "xss", "return builder.output(\"<b>\" + name + \"</b>\");", "return builder.output(name.get());"]
+]

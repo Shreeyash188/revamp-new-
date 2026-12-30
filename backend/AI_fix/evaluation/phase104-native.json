@@ -1,0 +1,41 @@
+[
+  {
+    "case": "session",
+    "before": [
+      {
+        "rule_id": "java.lang.security.audit.tainted-session-from-http-request.tainted-session-from-http-request",
+        "line": 4,
+        "end_line": 4,
+        "column": 47
+      }
+    ],
+    "after": [],
+    "seconds": 2.768
+  },
+  {
+    "case": "sort",
+    "before": [
+      {
+        "rule_id": "java.spring.security.injection.tainted-sql-string.tainted-sql-string",
+        "line": 3,
+        "end_line": 3,
+        "column": 12
+      }
+    ],
+    "after": [],
+    "seconds": 1.966
+  },
+  {
+    "case": "upload",
+    "before": [
+      {
+        "rule_id": "java.spring.security.injection.tainted-file-path.tainted-file-path",
+        "line": 3,
+        "end_line": 3,
+        "column": 19
+      }
+    ],
+    "after": [],
+    "seconds": 1.758
+  }
+]

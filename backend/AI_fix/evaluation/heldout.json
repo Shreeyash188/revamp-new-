@@ -1,0 +1,62 @@
+[
+  {
+    "id": "java-holdout",
+    "file": "held.java",
+    "source": "\tsession.setMaxInactiveInterval(-1);\r",
+    "edits": [
+      {
+        "search": "session.setMaxInactiveInterval(-1);",
+        "replace": "session.setMaxInactiveInterval(900);"
+      }
+    ],
+    "expected": "\tsession.setMaxInactiveInterval(900);\n"
+  },
+  {
+    "id": "py-holdout",
+    "file": "held.py",
+    "source": "\tapp.testing = True\r",
+    "edits": [
+      {
+        "search": "app.testing = True",
+        "replace": "app.testing = False"
+      }
+    ],
+    "expected": "\tapp.testing = False\n"
+  },
+  {
+    "id": "js-holdout",
+    "file": "held.js",
+    "source": "\tres.removeHeader(\"Cache-Control\");\r",
+    "edits": [
+      {
+        "search": "res.removeHeader(\"Cache-Control\");",
+        "replace": "res.setHeader(\"Cache-Control\", \"no-store\");"
+      }
+    ],
+    "expected": "\tres.setHeader(\"Cache-Control\", \"no-store\");\n"
+  },
+  {
+    "id": "ts-holdout",
+    "file": "held.ts",
+    "source": "\tconst maxAttempts: number = Infinity;\r",
+    "edits": [
+      {
+        "search": "const maxAttempts: number = Infinity;",
+        "replace": "const maxAttempts: number = 5;"
+      }
+    ],
+    "expected": "\tconst maxAttempts: number = 5;\n"
+  },
+  {
+    "id": "go-holdout",
+    "file": "held.go",
+    "source": "\tserver.MaxHeaderBytes = 0\r",
+    "edits": [
+      {
+        "search": "server.MaxHeaderBytes = 0",
+        "replace": "server.MaxHeaderBytes = 8192"
+      }
+    ],
+    "expected": "\tserver.MaxHeaderBytes = 8192\n"
+  }
+]

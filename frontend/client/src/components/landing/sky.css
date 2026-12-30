@@ -1,0 +1,130 @@
+.rv.sky {
+  --ink:#172038;
+  --paper:#f9fbff;
+  --soft:#495671;
+  --line:#d6dce9;
+  --lavender:#eef1fa;
+  --blue:#344dc2;
+  --sky-glass:#19153e59;
+  --sky-edge:#ffffff55;
+  --sky-ease:cubic-bezier(.16,1,.3,1);
+}
+.sky header {
+  position:absolute;
+  width:100%;
+  color:white;
+  background:transparent;
+}
+.sky .rv-wrap {width:min(88%,1480px)}
+.sky header .rv-bar {height:93px;border-bottom:1px solid #ffffff38}
+.sky .rv-brand {font:720 27px "Space Grotesk Variable",sans-serif;letter-spacing:-.055em}
+.sky header nav {font-size:15px;letter-spacing:-.018em;font-weight:510}
+.sky :is(header,.horizon) :focus-visible {outline-color:white}
+.sky .rv-btn,.sky .rv-actions a.rv-btn {
+  background:var(--sky-glass);
+  backdrop-filter:blur(14px);
+  border:1px solid var(--sky-edge);
+  font-size:15px;
+  font-weight:570;
+  letter-spacing:-.018em;
+  border-radius:40px;
+  padding:0 23px;
+  height:53px;
+}
+.rv.sky header .rv-btn {height:41px;padding:0 18px;font-size:14px}
+.sky .rv-actions {gap:14px}
+.rv.sky .primary {color:var(--ink);background:white;box-shadow:none}
+.rv.sky .rv-btn:hover {background:white;color:var(--ink);transform:translateY(-2px);text-decoration:none}
+.rv.sky .primary:hover {background:#e7efff}
+.horizon {
+  position:relative;
+  isolation:isolate;
+  color:white;
+  display:flex;
+  align-items:center;
+  min-height:max(665px,56.25vw);
+  background:#1a093b;
+  overflow:hidden;
+}
+.sky-images,.sky-images img,.sky-images:after {position:absolute;inset:0;width:100%;height:100%}
+.sky-images {z-index:-1;pointer-events:none}
+.sky-images img {
+  opacity:0;
+  transition:opacity 1s ease;
+  object-fit:fill;
+}
+.sky-images img.current {opacity:1}
+.sky-images:after {
+  content:"";
+  background:linear-gradient(180deg,#110d373d,transparent 21%),
+    linear-gradient(90deg,#0c0a3940 0%,transparent 59%);
+}
+.sky-body {padding:85px 0 127px}
+.sky-body h1 {font:545 min(7.28vw,124px)/1.075 "Inter Variable",sans-serif;letter-spacing:-.061em;margin-left:-.045em}
+.sky-body em {font:italic 400 1.11em/1 Georgia,"Times New Roman",serif;letter-spacing:-.055em}
+.sky-body p {color:white;font-size:clamp(17px,1.37vw,22px);width:min(42%,485px);letter-spacing:-.014em;line-height:1.57;margin:23px 0 31px;text-wrap:pretty;text-shadow:0 1px 6px #10052c66}
+.sky-switch {
+  position:absolute;
+  display:flex;
+  bottom:5%;
+  left:50%;
+  transform:translateX(-50%);
+  padding:5px;
+  border-radius:45px;
+  border:1px solid var(--sky-edge);
+  background:#100f37a3;
+  backdrop-filter:blur(22px);
+}
+.sky-switch button {padding:10px 17px;border-radius:30px;font-size:14px;font-weight:540;gap:8px}
+.sky-switch button:hover {background:#ffffff24}
+.sky-switch [aria-pressed=true],.sky-switch [aria-pressed=true]:hover {background:white;color:var(--ink)}
+.sky .rv-block {max-width:1180px;padding-block:clamp(68px,7vw,130px)}
+.sky .rv-block h2 {font:500 clamp(42px,5.4vw,84px)/1.1 Georgia,serif;letter-spacing:-.055em}
+.sky .rv-demo {--ink:#15192b;--paper:#f8faff;--lime:#adc6ff;--line:#303952;border-radius:18px;box-shadow:0 24px 60px #1523471c}
+.sky .rv-list {background:#1b2136}
+.sky .rv-list button:hover {background:#222c49}
+.sky .rv-list button[aria-pressed=true] {background:#29365a}
+.sky .rv-steps span {border:none;color:var(--blue);transform:none}
+.sky #faq {display:grid;grid-template-columns:42% 58%;align-items:start;text-align:left}
+.sky #faq h2 {max-width:8em;grid-row:1/5}
+.sky details {margin:0;width:100%;grid-column:2}
+@media(prefers-reduced-motion:no-preference){
+  .sky-body {animation:sky-enter .85s var(--sky-ease) both}
+  .sky-images {animation:sky-arrive 1.3s var(--sky-ease) both}
+  @keyframes sky-enter {from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+  @keyframes sky-arrive {from{opacity:.65}to{opacity:1}}
+}
+@media(max-width:1030px){
+  .sky .rv-actions .rv-btn,.sky .rv-actions a.rv-btn {height:48px;padding:0 15px;font-size:14px}
+  .sky header nav {gap:20px}
+  .horizon {min-height:630px}
+  .sky-images img {object-fit:cover;object-position:86% bottom;mask-image:linear-gradient(90deg,transparent,black 25%);height:56.25vw;top:auto}
+  .sky-images {mask-image:linear-gradient(0deg,black 0%,black 45vw,transparent 56vw)}
+  .horizon[data-sky=Day] {background:#032b88}
+  .horizon[data-sky=Night] {background:#02091b}
+  .horizon {transition:background-color 1s}
+  .sky-body p {width:45%;font-size:16px}
+}
+@media(max-width:800px){
+  .sky header .rv-bar {height:70px}
+  .sky .rv-brand {font-size:22px;gap:5px}
+  .sky header nav.expanded {background:#101333f5;border:0}
+  .rv.sky header .rv-btn {height:36px;padding:0 13px;font-size:13px}
+  .sky #faq {display:block;text-align:center}
+  .sky #faq h2 {margin:0 auto 22px}
+  .sky details {text-align:left;margin:auto}
+  .horizon {min-height:0;display:block;padding:111px 0 min(96vw,450px)}
+  .sky-body {padding:0;text-align:center}
+  .sky-body h1 {font-size:clamp(55px,14vw,83px)}
+  .sky-body p {max-width:440px;width:100%;font-size:16px;margin:18px auto 24px;text-wrap:balance}
+  .sky .rv-actions {justify-content:center;gap:10px}
+  .sky-images {mask-image:linear-gradient(0deg,black 0%,black min(79vw,375px),transparent min(97vw,465px))}
+  .sky-images img {width:100%;height:min(96vw,460px);object-position:100% 100%;mask-image:none}
+  .sky-switch {bottom:22px}
+  .sky-switch button {font-size:13px;padding:9px 13px;gap:6px}
+}
+@media(max-width:400px){
+  .sky .rv-actions .rv-btn,.sky .rv-actions a.rv-btn {height:45px;padding:0 10px;font-size:13px;gap:6px}
+  .sky-body p {font-size:15px}
+  .sky-switch button {padding:8px 10px}
+}

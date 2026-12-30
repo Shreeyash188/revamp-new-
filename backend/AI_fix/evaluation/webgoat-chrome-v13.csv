@@ -1,0 +1,53 @@
+﻿row,file,line,severity,rule_hint,run_1,run_2,run_3,run_3_notes,execution_v13
+1,MavenWrapperDownloader.java,92,medium,,patch / removal passed,patch / timeout,patch / removal passed,,pending
+2,CryptoIntegrationTest.java,36,medium,,patch / removal passed,patch / removal passed,patch / removal passed,,pending
+3,CryptoIntegrationTest.java,43,medium,,patch / removal passed,patch / removal passed,patch / removal passed,,pending
+4,LabelAndHintIntegrationTest.java,174,medium,,patch / removal passed,patch / removal passed,patch / removal passed,,pending
+5,Assignment5.java,45,high,,patch / removal passed,patch / removal passed,patch / removal passed,,pending
+6,Assignment5.java,50,high,,patch / removal passed,patch / removal passed,patch / removal passed,,pending
+7,EncodingAssignment.java,39,high,,rule remained,edit target absent,rule remained,,pending
+8,HashingAssignment.java,39,medium,,patch / removal passed,patch / removal passed,deferred,,pending
+9,InsecureDeserializationTask.java,43,critical,,patch / removal passed,patch / removal passed,signature changed,,pending
+10,HijackSessionAssignment.java,70,medium,httpOnly,patch / removal passed,patch / removal passed,patch / removal passed,,pending
+11,HijackSessionAssignment.java,70,medium,sameSite,patch / removal passed,patch / removal passed,patch / removal passed,Local SameSite repair. Check Spring compatibility and overlapping cookie edits.,pending
+12,JWTVotesEndpoint.java,121,medium,httpOnly,patch / removal passed,patch / removal passed,patch / removal passed,,pending
+13,JWTVotesEndpoint.java,121,medium,sameSite,rule remained,rule remained,patch / removal passed,Local SameSite repair. Check Spring compatibility and overlapping cookie edits.,pending
+14,JWTVotesEndpoint.java,121,medium,secure,patch / removal passed,patch / removal passed,patch / removal passed,,pending
+15,JWTVotesEndpoint.java,126,medium,httpOnly,patch / removal passed,patch / removal passed,patch / removal passed,,pending
+16,JWTVotesEndpoint.java,126,medium,sameSite,rule remained,new or relocated custom finding,patch / removal passed,Local SameSite repair. Check Spring compatibility and overlapping cookie edits.,pending
+17,JWTVotesEndpoint.java,126,medium,secure,patch / removal passed,patch / removal passed,patch / removal passed,,pending
+18,JWTHeaderJKUEndpoint.java,57,high,,invalid response,rule remained,rule remained,,pending
+19,SecurityQuestionAssignment.java,81,medium,,rule remained,rule remained,patch / removal passed,Review answer.get() type and output escaping before use,pending
+20,ProfileUploadRetrieval.java,100,critical,java.lang,patch / removal passed,patch / removal passed,patch / removal passed,,pending
+21,ProfileUploadRetrieval.java,100,critical,java.servlets,rule remained,rule remained,patch / removal passed,,pending
+22,SecurePasswordsAssignment.java,79,medium,,invalid response,rule remained,invalid response,Provider timeout before retry,pending
+23,SecurePasswordsAssignment.java,80,medium,,rule remained,rule remained,rate limited,Rate limited on both tries,pending
+24,SpoofCookieAssignment.java,60,medium,httpOnly,patch / removal passed,patch / removal passed,patch / removal passed,,pending
+25,SpoofCookieAssignment.java,60,medium,sameSite,syntax rejected,rule remained,patch / removal passed,Local SameSite repair. Check Spring compatibility and overlapping cookie edits.,pending
+26,SpoofCookieAssignment.java,60,medium,secure,patch / removal passed,patch / removal passed,patch / removal passed,Recovered after rate limit,pending
+27,SpoofCookieAssignment.java,77,medium,httpOnly,patch / removal passed,patch / removal passed,patch / removal passed,,pending
+28,SpoofCookieAssignment.java,77,medium,sameSite,rule remained,rule remained,patch / removal passed,Local SameSite repair. Check Spring compatibility and overlapping cookie edits.,pending
+29,SqlInjectionChallenge.java,60,high,,patch / removal passed,patch / removal passed,patch / removal passed,,pending
+30,SqlInjectionChallenge.java,62,critical,,patch / removal passed,patch / removal passed,patch / removal passed,,pending
+31,SqlInjectionChallenge.java,62,high,,patch / removal passed,patch / removal passed,patch / removal passed,,pending
+32,SqlInjectionLesson6b.java,55,medium,,patch / removal passed,patch / removal passed,patch / removal passed,,pending
+33,SqlInjectionLesson6b.java,59,medium,,patch / removal passed,patch / removal passed,patch / removal passed,,patch / removal passed
+34,SqlInjectionLesson10.java,56,high,,patch / removal passed,patch / removal passed,patch / removal passed,,unconfirmed
+35,SqlInjectionLesson5a.java,52,high,,patch / removal passed,patch / removal passed,patch / removal passed,,patch / removal passed
+36,SqlInjectionLesson5b.java,69,high,,patch / removal passed,rule remained,patch / removal passed,,patch / removal passed
+37,SqlInjectionLesson8.java,62,high,,rule remained,rule remained,patch / removal passed,,unconfirmed
+38,SqlInjectionLesson8.java,142,high,,rule remained,patch / removal passed,patch / removal passed,,unconfirmed
+39,SqlInjectionLesson9.java,65,high,,patch / removal passed,patch / removal passed,patch / removal passed,,unconfirmed
+40,Servers.java,51,high,,syntax rejected,syntax rejected,patch / removal passed,,unconfirmed
+41,SqlInjectionLesson10b.java,81,medium,,rule remained,rule remained,rule remained,,patch / timeout
+42,SqlInjectionLesson10b.java,115,medium,,patch / timeout,patch / removal passed,patch / removal passed,,patch / timeout
+43,SSRFTask1.java,47,medium,,patch / timeout,patch / removal passed,patch / removal passed,,unconfirmed
+44,CrossSiteScriptingLesson5a.java,77,medium,,patch / removal passed,rule remained,patch / timeout,,rule remained
+45,CrossSiteScriptingLesson5a.java,82,medium,,patch / timeout,rule remained,patch / timeout,,no patch
+46,CrossSiteScriptingLesson5a.java,89,medium,,patch / timeout,rule remained,patch / timeout,,rule remained
+47,Ping.java,32,critical,,patch / removal passed,patch / removal passed,pending,,patch / removal passed
+48,FileServer.java,79,high,,patch / removal passed,rule remained,pending,,patch / removal passed
+49,FileServer.java,79,critical,,patch / removal passed,patch / removal passed,pending,,rule remained
+50,application-webgoat.properties,77,medium,,invalid response,invalid response,pending,,no patch
+51,ClientSideFiltering.html,96,medium,,patch / skipped,patch / removal passed,pending,,patch / removal passed
+52,OpenRedirectRealRedirect.java,18,medium,,patch / removal passed,patch / removal passed,pending,,patch / removal passed

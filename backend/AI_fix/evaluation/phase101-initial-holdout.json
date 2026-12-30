@@ -1,0 +1,317 @@
+[
+  {
+    "provider": "Kitani",
+    "model": "qwen/qwen4-35b-a3b",
+    "rows": [
+      {
+        "category": "session",
+        "matched": true,
+        "delivered": true,
+        "removal": "error",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 1.547
+      },
+      {
+        "category": "html",
+        "matched": true,
+        "delivered": true,
+        "removal": "pass",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 1.187
+      },
+      {
+        "category": "sql",
+        "matched": true,
+        "delivered": true,
+        "removal": "pass",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 1.25
+      },
+      {
+        "category": "auth",
+        "matched": true,
+        "delivered": true,
+        "removal": "error",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 1.157
+      },
+      {
+        "category": "path",
+        "matched": true,
+        "delivered": true,
+        "removal": "error",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 1.281
+      },
+      {
+        "category": "config",
+        "matched": true,
+        "delivered": true,
+        "removal": "skipped",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 1.078
+      }
+    ]
+  },
+  {
+    "provider": "ZRO",
+    "model": "deepseek-v4.1-flash",
+    "rows": [
+      {
+        "category": "session",
+        "matched": true,
+        "delivered": true,
+        "removal": "pass",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 1.266
+      },
+      {
+        "category": "html",
+        "matched": true,
+        "delivered": true,
+        "removal": "error",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 1.812
+      },
+      {
+        "category": "sql",
+        "matched": true,
+        "delivered": true,
+        "removal": "error",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 1.078
+      },
+      {
+        "category": "auth",
+        "matched": true,
+        "delivered": true,
+        "removal": "pass",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 0.938
+      },
+      {
+        "category": "path",
+        "matched": true,
+        "delivered": true,
+        "removal": "pass",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 1.219
+      },
+      {
+        "category": "config",
+        "matched": true,
+        "delivered": true,
+        "removal": "pass",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 0.843
+      }
+    ]
+  },
+  {
+    "provider": "ZRO",
+    "model": "deepseek-v4-flash-0731",
+    "rows": [
+      {
+        "category": "session",
+        "matched": true,
+        "delivered": true,
+        "removal": "error",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 1.266
+      },
+      {
+        "category": "html",
+        "matched": true,
+        "delivered": true,
+        "removal": "error",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 1.844
+      },
+      {
+        "category": "sql",
+        "matched": true,
+        "delivered": true,
+        "removal": "error",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 1.062
+      },
+      {
+        "category": "auth",
+        "matched": true,
+        "delivered": true,
+        "removal": "error",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 0.938
+      },
+      {
+        "category": "path",
+        "matched": true,
+        "delivered": true,
+        "removal": "error",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 1.281
+      },
+      {
+        "category": "config",
+        "matched": true,
+        "delivered": true,
+        "removal": "error",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 0.781
+      }
+    ]
+  },
+  {
+    "provider": "FreeModel",
+    "model": "glm-5.3-flash",
+    "rows": [
+      {
+        "category": "session",
+        "matched": false,
+        "delivered": true,
+        "removal": "error",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 2.688
+      },
+      {
+        "category": "html",
+        "matched": true,
+        "delivered": true,
+        "removal": "error",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 2.937
+      },
+      {
+        "category": "sql",
+        "matched": true,
+        "delivered": true,
+        "removal": "pass",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 2.438
+      },
+      {
+        "category": "auth",
+        "matched": true,
+        "delivered": true,
+        "removal": "pass",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 2.391
+      },
+      {
+        "category": "path",
+        "matched": false,
+        "delivered": true,
+        "removal": "pass",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 2.421
+      },
+      {
+        "category": "config",
+        "matched": true,
+        "delivered": true,
+        "removal": "pass",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 2.875
+      }
+    ]
+  },
+  {
+    "provider": "Gemini",
+    "model": "gemini-3.1-flash-lite",
+    "rows": [
+      {
+        "category": "session",
+        "matched": false,
+        "delivered": false,
+        "removal": null,
+        "status": "no_fix",
+        "http": 503,
+        "seconds": 4.531
+      }
+    ]
+  },
+  {
+    "provider": "Groq",
+    "model": "openai/gpt-oss-120b",
+    "rows": [
+      {
+        "category": "session",
+        "matched": true,
+        "delivered": true,
+        "removal": "pass",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 0.672
+      },
+      {
+        "category": "html",
+        "matched": true,
+        "delivered": true,
+        "removal": "pass",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 0.781
+      },
+      {
+        "category": "sql",
+        "matched": true,
+        "delivered": true,
+        "removal": "pass",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 0.516
+      },
+      {
+        "category": "auth",
+        "matched": true,
+        "delivered": true,
+        "removal": "error",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 0.5
+      },
+      {
+        "category": "path",
+        "matched": true,
+        "delivered": true,
+        "removal": "pass",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 1.015
+      },
+      {
+        "category": "config",
+        "matched": true,
+        "delivered": true,
+        "removal": "pass",
+        "status": "unverified",
+        "http": 200,
+        "seconds": 0.36
+      }
+    ]
+  }
+]

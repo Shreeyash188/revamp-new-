@@ -1,0 +1,53 @@
+row,file,line,severity,rule_hint,baseline_after_retries,source_contract
+1,MavenWrapperDownloader.java,92,medium,,patch / removal passed,pass
+2,CryptoIntegrationTest.java,36,medium,,patch / removal passed,pass
+3,CryptoIntegrationTest.java,43,medium,,patch / removal passed,pass
+4,LabelAndHintIntegrationTest.java,174,medium,,patch / removal passed,pass
+5,Assignment5.java,45,high,,patch / removal passed,pass
+6,Assignment5.java,50,high,,patch / removal passed,pass
+7,EncodingAssignment.java,39,high,,rule remained,
+8,HashingAssignment.java,39,medium,,patch / removal passed,pass
+9,InsecureDeserializationTask.java,43,critical,,patch / removal passed,pass
+10,HijackSessionAssignment.java,70,medium,httpOnly,patch / removal passed,pass
+11,HijackSessionAssignment.java,70,medium,sameSite,patch / removal passed,pass
+12,JWTVotesEndpoint.java,121,medium,httpOnly,patch / removal passed,pass
+13,JWTVotesEndpoint.java,121,medium,sameSite,rule remained,
+14,JWTVotesEndpoint.java,121,medium,secure,patch / removal passed,pass
+15,JWTVotesEndpoint.java,126,medium,httpOnly,patch / removal passed,pass
+16,JWTVotesEndpoint.java,126,medium,sameSite,rule remained,
+17,JWTVotesEndpoint.java,126,medium,secure,patch / removal passed,pass
+18,JWTHeaderJKUEndpoint.java,57,high,,invalid response,
+19,SecurityQuestionAssignment.java,81,medium,,rule remained,
+20,ProfileUploadRetrieval.java,100,critical,java.lang,patch / removal passed,review required
+21,ProfileUploadRetrieval.java,100,critical,java.servlets,rule remained,
+22,SecurePasswordsAssignment.java,79,medium,,invalid response,
+23,SecurePasswordsAssignment.java,80,medium,,rule remained,
+24,SpoofCookieAssignment.java,60,medium,httpOnly,patch / removal passed,pass
+25,SpoofCookieAssignment.java,60,medium,sameSite,syntax rejected,
+26,SpoofCookieAssignment.java,60,medium,secure,patch / removal passed,pass
+27,SpoofCookieAssignment.java,77,medium,httpOnly,patch / removal passed,pass
+28,SpoofCookieAssignment.java,77,medium,sameSite,rule remained,
+29,SqlInjectionChallenge.java,60,high,,patch / removal passed,pass
+30,SqlInjectionChallenge.java,62,critical,,patch / removal passed,pass
+31,SqlInjectionChallenge.java,62,high,,patch / removal passed,pass
+32,SqlInjectionLesson6b.java,55,medium,,patch / removal passed,pass
+33,SqlInjectionLesson6b.java,59,medium,,patch / removal passed,pass
+34,SqlInjectionLesson10.java,56,high,,patch / removal passed,pass
+35,SqlInjectionLesson5a.java,52,high,,patch / removal passed,pass
+36,SqlInjectionLesson5b.java,69,high,,patch / removal passed,pass
+37,SqlInjectionLesson8.java,62,high,,rule remained,
+38,SqlInjectionLesson8.java,142,high,,rule remained,
+39,SqlInjectionLesson9.java,65,high,,patch / removal passed,pass
+40,Servers.java,51,high,,syntax rejected,
+41,SqlInjectionLesson10b.java,81,medium,,rule remained,
+42,SqlInjectionLesson10b.java,115,medium,,patch / timeout,pass
+43,SSRFTask1.java,47,medium,,patch / timeout,pass
+44,CrossSiteScriptingLesson5a.java,77,medium,,patch / removal passed,pass
+45,CrossSiteScriptingLesson5a.java,82,medium,,patch / timeout,pass
+46,CrossSiteScriptingLesson5a.java,89,medium,,patch / timeout,pass
+47,Ping.java,32,critical,,patch / removal passed,pass
+48,FileServer.java,79,high,,patch / removal passed,pass
+49,FileServer.java,79,critical,,patch / removal passed,pass
+50,application-webgoat.properties,77,medium,,invalid response,
+51,ClientSideFiltering.html,96,medium,,patch / skipped,
+52,OpenRedirectRealRedirect.java,18,medium,,patch / removal passed,pass

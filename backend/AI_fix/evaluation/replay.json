@@ -1,0 +1,65 @@
+{
+  "suite": "f017c26e6a10e34e32551ce1f594c62ddff93949bca1c2397a36075e8cc87ad1",
+  "languages": {
+    "java": {
+      "saved_edits_only": {
+        "n": 1,
+        "correct": 1,
+        "false_approvals": 0,
+        "abstentions": 0,
+        "median_s": 0.0003066000062972307,
+        "p95_s": 0.0003066000062972307,
+        "seconds_per_correct": 0.0003066000062972307,
+        "cost_per_correct": null
+      }
+    },
+    "python": {
+      "saved_edits_only": {
+        "n": 1,
+        "correct": 1,
+        "false_approvals": 0,
+        "abstentions": 0,
+        "median_s": 0.0001508999994257465,
+        "p95_s": 0.0001508999994257465,
+        "seconds_per_correct": 0.0001508999994257465,
+        "cost_per_correct": null
+      }
+    },
+    "javascript": {
+      "saved_edits_only": {
+        "n": 1,
+        "correct": 1,
+        "false_approvals": 0,
+        "abstentions": 0,
+        "median_s": 6.150000263005495e-05,
+        "p95_s": 6.150000263005495e-05,
+        "seconds_per_correct": 6.150000263005495e-05,
+        "cost_per_correct": null
+      }
+    },
+    "typescript": {
+      "saved_edits_only": {
+        "n": 1,
+        "correct": 1,
+        "false_approvals": 0,
+        "abstentions": 0,
+        "median_s": 4.199999966658652e-05,
+        "p95_s": 4.199999966658652e-05,
+        "seconds_per_correct": 4.199999966658652e-05,
+        "cost_per_correct": null
+      }
+    },
+    "go": {
+      "saved_edits_only": {
+        "n": 1,
+        "correct": 1,
+        "false_approvals": 0,
+        "abstentions": 0,
+        "median_s": 4.0899998566601425e-05,
+        "p95_s": 4.0899998566601425e-05,
+        "seconds_per_correct": 4.0899998566601425e-05,
+        "cost_per_correct": null
+      }
+    }
+  }
+}

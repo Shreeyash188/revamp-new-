@@ -1,0 +1,266 @@
+[
+  {
+    "provider": "Kitani",
+    "model": "qwen/qwen4-35b-a3b",
+    "rows": [
+      {
+        "category": "admin",
+        "severity": "critical",
+        "delivered": true,
+        "removal": "pass",
+        "matched": true,
+        "status": "unverified",
+        "http": 200,
+        "seconds": 3.859
+      },
+      {
+        "category": "tenant",
+        "severity": "high",
+        "delivered": true,
+        "removal": "pass",
+        "matched": true,
+        "status": "unverified",
+        "http": 200,
+        "seconds": 1.063
+      },
+      {
+        "category": "keys",
+        "severity": "critical",
+        "delivered": true,
+        "removal": "pass",
+        "matched": true,
+        "status": "unverified",
+        "http": 200,
+        "seconds": 1.109
+      },
+      {
+        "category": "sql",
+        "severity": "high",
+        "delivered": true,
+        "removal": "pass",
+        "matched": true,
+        "status": "unverified",
+        "http": 200,
+        "seconds": 1.266
+      },
+      {
+        "category": "path",
+        "severity": "high",
+        "delivered": true,
+        "removal": "pass",
+        "matched": true,
+        "status": "unverified",
+        "http": 200,
+        "seconds": 1.109
+      },
+      {
+        "category": "decode",
+        "severity": "critical",
+        "delivered": true,
+        "removal": "pass",
+        "matched": true,
+        "status": "unverified",
+        "http": 200,
+        "seconds": 1.078
+      }
+    ]
+  },
+  {
+    "provider": "Apinex",
+    "model": "free/deepseek-v4.1-flash",
+    "rows": [
+      {
+        "category": "admin",
+        "severity": "critical",
+        "delivered": true,
+        "removal": "pass",
+        "matched": true,
+        "status": "unverified",
+        "http": 200,
+        "seconds": 4.047
+      },
+      {
+        "category": "tenant",
+        "severity": "high",
+        "delivered": true,
+        "removal": "pass",
+        "matched": true,
+        "status": "unverified",
+        "http": 200,
+        "seconds": 1.266
+      },
+      {
+        "category": "keys",
+        "severity": "critical",
+        "delivered": true,
+        "removal": "pass",
+        "matched": true,
+        "status": "unverified",
+        "http": 200,
+        "seconds": 3.828
+      },
+      {
+        "category": "sql",
+        "severity": "high",
+        "delivered": true,
+        "removal": "pass",
+        "matched": true,
+        "status": "unverified",
+        "http": 200,
+        "seconds": 2.578
+      },
+      {
+        "category": "path",
+        "severity": "high",
+        "delivered": true,
+        "removal": "pass",
+        "matched": true,
+        "status": "unverified",
+        "http": 200,
+        "seconds": 4.953
+      },
+      {
+        "category": "decode",
+        "severity": "critical",
+        "delivered": false,
+        "removal": null,
+        "matched": false,
+        "status": "no_fix",
+        "http": 429,
+        "seconds": 0.219
+      }
+    ]
+  },
+  {
+    "provider": "FreeModel",
+    "model": "gpt-6-luna",
+    "rows": [
+      {
+        "category": "admin",
+        "severity": "critical",
+        "delivered": true,
+        "removal": "pass",
+        "matched": true,
+        "status": "unverified",
+        "http": 200,
+        "seconds": 2.437
+      },
+      {
+        "category": "tenant",
+        "severity": "high",
+        "delivered": true,
+        "removal": "pass",
+        "matched": true,
+        "status": "unverified",
+        "http": 200,
+        "seconds": 1.329
+      },
+      {
+        "category": "keys",
+        "severity": "critical",
+        "delivered": true,
+        "removal": "pass",
+        "matched": true,
+        "status": "unverified",
+        "http": 200,
+        "seconds": 1.296
+      },
+      {
+        "category": "sql",
+        "severity": "high",
+        "delivered": true,
+        "removal": "pass",
+        "matched": true,
+        "status": "unverified",
+        "http": 200,
+        "seconds": 1.454
+      },
+      {
+        "category": "path",
+        "severity": "high",
+        "delivered": true,
+        "removal": "pass",
+        "matched": true,
+        "status": "unverified",
+        "http": 200,
+        "seconds": 1.234
+      },
+      {
+        "category": "decode",
+        "severity": "critical",
+        "delivered": true,
+        "removal": "pass",
+        "matched": true,
+        "status": "unverified",
+        "http": 200,
+        "seconds": 1.25
+      }
+    ]
+  },
+  {
+    "provider": "FreeModel",
+    "model": "glm-5.3-flash",
+    "rows": [
+      {
+        "category": "admin",
+        "severity": "critical",
+        "delivered": true,
+        "removal": "pass",
+        "matched": true,
+        "status": "unverified",
+        "http": 200,
+        "seconds": 3.094
+      },
+      {
+        "category": "tenant",
+        "severity": "high",
+        "delivered": true,
+        "removal": "pass",
+        "matched": true,
+        "status": "unverified",
+        "http": 200,
+        "seconds": 2.359
+      },
+      {
+        "category": "keys",
+        "severity": "critical",
+        "delivered": true,
+        "removal": "pass",
+        "matched": true,
+        "status": "unverified",
+        "http": 200,
+        "seconds": 2.313
+      },
+      {
+        "category": "sql",
+        "severity": "high",
+        "delivered": true,
+        "removal": "pass",
+        "matched": true,
+        "status": "unverified",
+        "http": 200,
+        "seconds": 2.859
+      },
+      {
+        "category": "path",
+        "severity": "high",
+        "delivered": true,
+        "removal": "pass",
+        "matched": true,
+        "status": "unverified",
+        "http": 200,
+        "seconds": 1.875
+      },
+      {
+        "category": "decode",
+        "severity": "critical",
+        "delivered": true,
+        "removal": "pass",
+        "matched": true,
+        "status": "unverified",
+        "http": 200,
+        "seconds": 2.156
+      }
+    ]
+  }
+]

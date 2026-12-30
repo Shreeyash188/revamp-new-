@@ -1,0 +1,129 @@
+{
+  "mode": "live-synthetic",
+  "cases": [
+    "simple",
+    "direct",
+    "plan",
+    "planned"
+  ],
+  "catalog_only": {
+    "ZRO": {
+      "catalog_http": 200,
+      "reason": "free_only_billing_unconfirmed"
+    }
+  },
+  "results": {
+    "INFERWAY": {
+      "model": "qwen/qwen4-35b-a3b-uncensored",
+      "status": "complete",
+      "timings": {
+        "simple": 1.02,
+        "direct": 12.27,
+        "plan": 2.78,
+        "planned": 0.75
+      },
+      "simple": {
+        "matches_fixture": true,
+        "behavior": "unknown",
+        "source_status": "verified",
+        "published": "unverified"
+      },
+      "direct": {
+        "matches_fixture": true,
+        "behavior": "pass",
+        "source_status": "verified",
+        "published": "unverified"
+      },
+      "planned": {
+        "matches_fixture": true,
+        "behavior": "pass",
+        "source_status": "verified",
+        "published": "unverified"
+      }
+    },
+    "SANDBASE": {
+      "model": "deepseek/deepseek-v4.1-flash:free",
+      "status": "complete",
+      "timings": {
+        "simple": 11.75,
+        "direct": 27.16,
+        "plan": 24.44,
+        "planned": 25.2
+      },
+      "simple": {
+        "matches_fixture": true,
+        "behavior": "unknown",
+        "source_status": "verified",
+        "published": "unverified"
+      },
+      "direct": {
+        "matches_fixture": true,
+        "behavior": "pass",
+        "source_status": "verified",
+        "published": "unverified"
+      },
+      "planned": {
+        "matches_fixture": true,
+        "behavior": "pass",
+        "source_status": "verified",
+        "published": "unverified"
+      }
+    },
+    "NUMES": {
+      "model": "deepseek/deepseek-v4.1-flash:free",
+      "status": "http_429",
+      "timings": {
+        "simple": 3.8,
+        "direct": 3.59,
+        "plan": 0.31
+      },
+      "simple": {
+        "matches_fixture": true,
+        "behavior": "unknown",
+        "source_status": "verified",
+        "published": "unverified"
+      },
+      "direct": {
+        "matches_fixture": true,
+        "behavior": "pass",
+        "source_status": "verified",
+        "published": "unverified"
+      }
+    },
+    "TOKENROUTER": {
+      "model": "deepseek/deepseek-v4.1-flash-1214-free",
+      "status": "timeout",
+      "timings": {
+        "simple": 12.5,
+        "direct": 35.02
+      },
+      "simple": {
+        "matches_fixture": true,
+        "behavior": "unknown",
+        "source_status": "verified",
+        "published": "unverified"
+      }
+    },
+    "NVIDIA": {
+      "model": "z-ai/glm-5.3-flash",
+      "status": "timeout",
+      "timings": {
+        "simple": 35.47
+      }
+    },
+    "NVIDIA_OSS": {
+      "model": "openai/gpt-oss-120b",
+      "status": "http_410",
+      "timings": {
+        "simple": 0.56
+      }
+    },
+    "OPENROUTER": {
+      "model": "z-ai/glm-5.3:free",
+      "status": "http_429",
+      "timings": {
+        "simple": 3.42
+      }
+    }
+  }
+}

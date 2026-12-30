@@ -1,0 +1,794 @@
+/* Self-hosted variable fonts (Fontsource) — no render-blocking third-party
+   font requests; family names: "Inter Variable", "Space Grotesk Variable",
+   "JetBrains Mono Variable". See DESIGN.md §6.1. */
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/jetbrains-mono";
+@import "@fontsource-variable/space-grotesk";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* DARK MODE ONLY - PROFESSIONAL SECURITY THEME */
+:root {
+  --button-outline: rgba(255,255,255, .12);
+  --badge-outline: rgba(255,255,255, .08);
+
+  /* Automatic computation of border around primary / danger buttons */
+  --opaque-button-border-intensity: 12; /* In terms of percentages */
+
+  /* Backgrounds applied on top of other backgrounds when hovered/active */
+  --elevate-1: rgba(64, 165, 245, .06);
+  --elevate-2: rgba(64, 165, 245, .12);
+
+  /* Professional Dark Security Color Scheme */
+  --background: 218 23% 6%;
+
+  --foreground: 0 0% 96%;
+
+  --border: 218 20% 14%;
+
+  --card: 218 20% 9%;
+
+  --card-foreground: 0 0% 94%;
+
+  --card-border: 218 18% 16%;
+
+  --sidebar: 218 22% 8%;
+
+  --sidebar-foreground: 0 0% 94%;
+
+  --sidebar-border: 218 20% 13%;
+
+  --sidebar-primary: 210 85% 75%;
+
+  --sidebar-primary-foreground: 218 23% 6%;
+
+  --sidebar-accent: 218 25% 15%;
+
+  --sidebar-accent-foreground: 210 85% 75%;
+
+  --sidebar-ring: 210 85% 75%;
+
+  --popover: 218 20% 9%;
+
+  --popover-foreground: 0 0% 94%;
+
+  --popover-border: 218 18% 16%;
+
+  /* Enhanced Primary Colors with Light Professional Blue */
+  --primary: 210 85% 75%;
+
+  --primary-foreground: 218 23% 6%;
+
+  --secondary: 218 18% 18%;
+
+  --secondary-foreground: 0 0% 88%;
+
+  --muted: 218 20% 12%;
+
+  --muted-foreground: 0 0% 68%;
+
+  --accent: 200 90% 78%;
+
+  --accent-foreground: 218 23% 6%;
+
+  /* Security Status Colors */
+  --destructive: 0 85% 62%;
+
+  --destructive-foreground: 0 0% 100%;
+
+  --success: 142 70% 55%;
+
+  --warning: 35 95% 62%;
+
+  --info: 200 90% 78%;
+
+  /* Security Vulnerability Level Colors */
+  --critical: 0 85% 62%;
+  --critical-foreground: 0 0% 100%;
+  
+  --medium: 30 100% 60%;
+  --medium-foreground: 0 0% 10%;
+  
+  --low: 142 70% 55%;
+  --low-foreground: 0 0% 10%;
+
+  --input: 218 18% 16%;
+  --ring: 210 85% 75%;
+  
+  /* Professional Light Blue Chart Colors */
+  --chart-1: 210 85% 75%;
+  --chart-2: 142 70% 55%;
+  --chart-3: 35 95% 62%;
+  --chart-4: 280 70% 75%;
+  --chart-5: 320 65% 70%;
+
+  /* Professional Typography */
+  --font-sans: 'Inter Variable', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: 'Inter Variable', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', 'SF Mono', Consolas, monospace;
+  --font-display: 'Space Grotesk Variable', 'Inter Variable', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* ===================================
+     O.D. LANDING THEME TOKENS
+     RGB triplets (r g b) so Tailwind's
+     <alpha-value> opacity syntax works.
+  =================================== */
+  --od-bg: 8 10 14;            /* #080a0e  page background   */
+  --od-bg-elevated: 12 15 21;  /* #0c0f15  raised sections   */
+  --od-surface: 16 20 27;      /* #10141b  cards             */
+  --od-surface-2: 23 28 37;    /* #171c25  nested panels     */
+  --od-border: 38 44 56;       /* #262c38  hairline borders   */
+  --od-border-strong: 62 70 86;
+  --od-fg: 232 238 246;        /* #e8eef6  primary text      */
+  --od-muted: 140 149 165;     /* #8c95a5  secondary text    */
+  --od-faint: 90 98 112;       /* #5a6270  tertiary text     */
+  --od-accent: 56 189 248;     /* #38bdf8  sky-400           */
+  --od-accent-2: 129 140 248;  /* #818cf8  indigo-400        */
+  --od-mint: 52 211 153;       /* #34d399  emerald-400       */
+
+  /* Severity palette */
+  --sev-critical: 244 63 94;   /* #f43f5e  rose-500 */
+  --sev-high: 251 146 60;      /* #fb923c  orange-400 */
+  --sev-medium: 234 179 8;     /* #eab308  yellow-500 */
+  --sev-low: 96 165 250;       /* #60a5fa  blue-400 */
+  --sev-info: 161 161 170;     /* #a1a1aa  zinc-400 */
+
+  /* Code syntax palette (diff / code views only — never for UI chrome) */
+  --syntax-keyword: 198 90% 76%;   /* #7dd3fc  sky-300   */
+  --syntax-string: 142 62% 70%;    /* #7ee2a8  green-300 */
+  --syntax-number: 25 92% 72%;     /* #fdba74  orange-300 */
+  --syntax-comment: 220 12% 50%;   /* #737d8c  slate-400 */
+  --syntax-type: 173 78% 63%;      /* #5eead4  teal-300  */
+  --syntax-call: 226 82% 80%;      /* #a5bdfd  indigo-300 */
+
+  /* Professional Light Blue Highlighting Effects */
+  --highlight-primary: 210 85% 75%;
+  --highlight-accent: 200 90% 78%;
+  --highlight-success: 142 70% 55%;
+  --highlight-warning: 35 95% 62%;
+  --highlight-danger: 0 85% 62%;
+  
+  /* Enhanced Shadows for Depth with Light Blue */
+  --shadow-glow: 0 0 20px hsl(210 85% 75% / 0.15);
+  --shadow-primary: 0 8px 32px hsl(210 85% 75% / 0.12);
+  --shadow-accent: 0 4px 24px hsl(200 90% 78% / 0.10);
+  --radius: 0.8rem;
+  --shadow-2xs: 0px 2px 0px 0px hsl(9, 75%, 61% / 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(9, 75%, 61% / 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(9, 75%, 61% / 0.00), 0px 1px 2px -1px hsl(9, 75%, 61% / 0.00);
+  --shadow: 0px 2px 0px 0px hsl(9, 75%, 61% / 0.00), 0px 1px 2px -1px hsl(9, 75%, 61% / 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(9, 75%, 61% / 0.00), 0px 2px 4px -1px hsl(9, 75%, 61% / 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(9, 75%, 61% / 0.00), 0px 4px 6px -1px hsl(9, 75%, 61% / 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(9, 75%, 61% / 0.00), 0px 8px 10px -1px hsl(9, 75%, 61% / 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(9, 75%, 61% / 0.00);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+
+  /* Automatically computed borders - intensity can be controlled by the user by the --opaque-button-border-intensity setting */
+
+  /* Fallback for older browsers */
+  --sidebar-primary-border: hsl(var(--sidebar-primary));
+  --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --sidebar-accent-border: hsl(var(--sidebar-accent));
+  --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --primary-border: hsl(var(--primary));
+  --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --secondary-border: hsl(var(--secondary));
+  --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --muted-border: hsl(var(--muted));
+  --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --accent-border: hsl(var(--accent));
+  --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+
+  /* Fallback for older browsers */
+  --destructive-border: hsl(var(--destructive));
+  --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
+}
+
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+
+  /* Force dark mode globally */
+  html {
+    color-scheme: dark;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  /* Enhanced focus states with professional glow */
+  *:focus-visible {
+    @apply outline-none ring-2 ring-offset-2 ring-offset-background;
+    transition: all 150ms ease-in-out;
+    box-shadow: var(--shadow-glow);
+  }
+
+  /* Themed browser surfaces — selection, scrollbars, and caret carry the
+     design system instead of shipping platform defaults. */
+  ::selection {
+    background: hsl(var(--primary) / 0.28);
+    color: hsl(var(--foreground));
+  }
+
+  html {
+    scrollbar-color: hsl(var(--border)) transparent;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--border));
+    border-radius: 9999px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--od-border-strong));
+    background-clip: content-box;
+  }
+
+  input,
+  textarea {
+    caret-color: hsl(var(--primary));
+  }
+}
+
+/**
+ * Using the elevate system.
+ * Automatic contrast adjustment.
+ *
+ * <element className="hover-elevate" />
+ * <element className="active-elevate-2" />
+ *
+ * // Using the tailwind utility when a data attribute is "on"
+ * <element className="toggle-elevate data-[state=on]:toggle-elevated" />
+ * // Or manually controlling the toggle state
+ * <element className="toggle-elevate toggle-elevated" />
+ *
+ * Elevation systems have to handle many states.
+ * - not-hovered, vs. hovered vs. active  (three mutually exclusive states)
+ * - toggled or not
+ * - focused or not (this is not handled with these utilities)
+ *
+ * Even without handling focused or not, this is six possible combinations that
+ * need to be distinguished from eachother visually.
+ */
+@layer utilities {
+
+  /* Hide ugly search cancel button in Chrome until we can style it properly */
+  input[type="search"]::-webkit-search-cancel-button {
+    @apply hidden;
+  }
+
+  /* Placeholder styling for contentEditable div */
+  [contenteditable][data-placeholder]:empty::before {
+    content: attr(data-placeholder);
+    color: hsl(var(--muted-foreground));
+    pointer-events: none;
+  }
+
+  /* .no-default-hover-elevate/no-default-active-elevate is an escape hatch so consumers of
+   * buttons/badges can remove the automatic brightness adjustment on interactions
+   * and program their own. */
+  .no-default-hover-elevate {}
+
+  .no-default-active-elevate {}
+
+
+  /**
+   * Toggleable backgrounds go behind the content. Hoverable/active goes on top.
+   * This way they can stack/compound. Both will overlap the parent's borders!
+   * So borders will be automatically adjusted both on toggle, and hover/active,
+   * and they will be compounded.
+   */
+  .toggle-elevate::before,
+  .toggle-elevate-2::before {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0px;
+    /*border-radius: inherit;   match rounded corners */
+    border-radius: inherit;
+    z-index: -1;
+    /* sits behind content but above backdrop */
+  }
+
+  .toggle-elevate.toggle-elevated::before {
+    background-color: var(--elevate-2);
+  }
+
+  /* If there's a 1px border, adjust the inset so that it covers that parent's border */
+  .border.toggle-elevate::before {
+    inset: -1px;
+  }
+
+  /* Does not work on elements with overflow:hidden! */
+  .hover-elevate:not(.no-default-hover-elevate),
+  .active-elevate:not(.no-default-active-elevate),
+  .hover-elevate-2:not(.no-default-hover-elevate),
+  .active-elevate-2:not(.no-default-active-elevate) {
+    position: relative;
+    z-index: 0;
+  }
+
+  .hover-elevate:not(.no-default-hover-elevate)::after,
+  .active-elevate:not(.no-default-active-elevate)::after,
+  .hover-elevate-2:not(.no-default-hover-elevate)::after,
+  .active-elevate-2:not(.no-default-active-elevate)::after {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0px;
+    /*border-radius: inherit;   match rounded corners */
+    border-radius: inherit;
+    z-index: 999;
+    /* sits in front of content */
+  }
+
+  .hover-elevate:hover:not(.no-default-hover-elevate)::after,
+  .active-elevate:active:not(.no-default-active-elevate)::after {
+    background-color: var(--elevate-1);
+  }
+
+  .hover-elevate-2:hover:not(.no-default-hover-elevate)::after,
+  .active-elevate-2:active:not(.no-default-active-elevate)::after {
+    background-color: var(--elevate-2);
+  }
+
+  /* If there's a 1px border, adjust the inset so that it covers that parent's border */
+  .border.hover-elevate:not(.no-hover-interaction-elevate)::after,
+  .border.active-elevate:not(.no-active-interaction-elevate)::after,
+  .border.hover-elevate-2:not(.no-hover-interaction-elevate)::after,
+  .border.active-elevate-2:not(.no-active-interaction-elevate)::after,
+  .border.hover-elevate:not(.no-hover-interaction-elevate)::after {
+    inset: -1px;
+  }
+
+  /* Professional Animation Enhancements */
+  
+  /* Smooth slide-in animation for elements */
+  .slide-in {
+    animation: slideIn 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+  }
+
+  .slide-in-delay {
+    animation: slideIn 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) 0.2s forwards;
+    opacity: 0;
+  }
+
+  /* Fade in animation with slight scale */
+  .fade-in-scale {
+    animation: fadeInScale 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+  }
+
+  /* Bounce in animation for buttons */
+  .bounce-in {
+    animation: bounceIn 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+  }
+
+  /* Floating animation for hero elements */
+  .float {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  /* Pulse animation for loading states */
+  .pulse-glow {
+    animation: pulseGlow 2s ease-in-out infinite;
+  }
+
+  /* Enhanced hover scale animation */
+  .hover-scale {
+    transition: transform 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  .hover-scale:hover {
+    transform: scale(1.02);
+  }
+
+  /* Smooth backdrop blur animation */
+  .backdrop-blur-animate {
+    backdrop-filter: blur(0px);
+    transition: backdrop-filter 0.3s ease-in-out;
+  }
+
+  .backdrop-blur-animate.active {
+    backdrop-filter: blur(12px);
+  }
+
+  /* Loading spinner */
+  .spinner {
+    animation: spin 1s linear infinite;
+  }
+
+  /* Stagger animation for lists */
+  .stagger-animation {
+    animation: slideInStagger 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+  }
+
+  /* Success ripple effect */
+  .success-ripple {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .success-ripple::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(34, 197, 94, 0.3);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+  }
+
+  .success-ripple.triggered::after {
+    width: 300px;
+    height: 300px;
+  }
+
+  /* Professional Highlighting Classes */
+  .highlight-primary {
+    background: linear-gradient(135deg, hsl(var(--highlight-primary) / 0.1), hsl(var(--highlight-primary) / 0.05));
+    border: 1px solid hsl(var(--highlight-primary) / 0.2);
+    box-shadow: 0 0 20px hsl(var(--highlight-primary) / 0.08);
+  }
+
+  .highlight-accent {
+    background: linear-gradient(135deg, hsl(var(--highlight-accent) / 0.1), hsl(var(--highlight-accent) / 0.05));
+    border: 1px solid hsl(var(--highlight-accent) / 0.2);
+    box-shadow: 0 0 16px hsl(var(--highlight-accent) / 0.08);
+  }
+
+  .highlight-success {
+    background: linear-gradient(135deg, hsl(var(--highlight-success) / 0.1), hsl(var(--highlight-success) / 0.05));
+    border: 1px solid hsl(var(--highlight-success) / 0.2);
+    box-shadow: 0 0 12px hsl(var(--highlight-success) / 0.08);
+  }
+
+  .highlight-warning {
+    background: linear-gradient(135deg, hsl(var(--highlight-warning) / 0.1), hsl(var(--highlight-warning) / 0.05));
+    border: 1px solid hsl(var(--highlight-warning) / 0.2);
+    box-shadow: 0 0 14px hsl(var(--highlight-warning) / 0.08);
+  }
+
+  .highlight-danger {
+    background: linear-gradient(135deg, hsl(var(--highlight-danger) / 0.1), hsl(var(--highlight-danger) / 0.05));
+    border: 1px solid hsl(var(--highlight-danger) / 0.2);
+    box-shadow: 0 0 16px hsl(var(--highlight-danger) / 0.08);
+  }
+
+  /* Text highlighting effects */
+  .text-highlight-primary {
+    color: hsl(var(--highlight-primary));
+    text-shadow: 0 0 8px hsl(var(--highlight-primary) / 0.3);
+  }
+
+  .text-highlight-accent {
+    color: hsl(var(--highlight-accent));
+    text-shadow: 0 0 8px hsl(var(--highlight-accent) / 0.3);
+  }
+
+  .text-highlight-success {
+    color: hsl(var(--highlight-success));
+    text-shadow: 0 0 6px hsl(var(--highlight-success) / 0.3);
+  }
+
+  .text-highlight-warning {
+    color: hsl(var(--highlight-warning));
+    text-shadow: 0 0 6px hsl(var(--highlight-warning) / 0.3);
+  }
+
+  .text-highlight-danger {
+    color: hsl(var(--highlight-danger));
+    text-shadow: 0 0 8px hsl(var(--highlight-danger) / 0.3);
+  }
+
+  /* Enhanced glow effects */
+  .glow-primary {
+    box-shadow: 0 0 30px hsl(var(--primary) / 0.4), 0 0 60px hsl(var(--primary) / 0.2);
+  }
+
+  .glow-accent {
+    box-shadow: 0 0 25px hsl(var(--accent) / 0.4), 0 0 50px hsl(var(--accent) / 0.2);
+  }
+
+  .glow-success {
+    box-shadow: 0 0 20px hsl(var(--success) / 0.4), 0 0 40px hsl(var(--success) / 0.2);
+  }
+
+  /* ===================================
+     O.D. LANDING THEME UTILITIES
+  =================================== */
+  .od-grid {
+    background-image:
+      linear-gradient(to right, rgb(var(--od-border) / 0.35) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(var(--od-border) / 0.35) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+
+  .od-grid-fade {
+    -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 40%, transparent 100%);
+    mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 40%, transparent 100%);
+  }
+
+  .od-scan-line {
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, rgb(var(--od-accent) / 0.8), transparent);
+    animation: odScan 2.6s ease-in-out infinite;
+    pointer-events: none;
+  }
+
+  .od-pulse-dot {
+    position: relative;
+    width: 6px;
+    height: 6px;
+    border-radius: 9999px;
+    background: rgb(var(--od-mint));
+  }
+
+  .od-pulse-dot::after {
+    content: "";
+    position: absolute;
+    inset: -3px;
+    border-radius: 9999px;
+    border: 1px solid rgb(var(--od-mint) / 0.6);
+    animation: odPing 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+  }
+
+  /* Security Vulnerability Level Glow Effects */
+  .glow-critical {
+    box-shadow: 0 0 20px hsl(var(--critical) / 0.4), 0 0 40px hsl(var(--critical) / 0.2);
+  }
+
+  .glow-medium {
+    box-shadow: 0 0 20px hsl(var(--medium) / 0.4), 0 0 40px hsl(var(--medium) / 0.2);
+  }
+
+  .glow-low {
+    box-shadow: 0 0 20px hsl(var(--low) / 0.4), 0 0 40px hsl(var(--low) / 0.2);
+  }
+
+  /* Professional gradient backgrounds */
+  .bg-gradient-primary {
+    background: linear-gradient(135deg, hsl(var(--primary) / 0.8), hsl(var(--primary) / 0.6));
+  }
+
+  .bg-gradient-accent {
+    background: linear-gradient(135deg, hsl(var(--accent) / 0.8), hsl(var(--accent) / 0.6));
+  }
+
+  .bg-gradient-card {
+    background: linear-gradient(135deg, hsl(var(--card)), hsl(var(--card) / 0.8));
+    backdrop-filter: blur(20px);
+  }
+
+  /* Enhanced borders with glow */
+  .border-glow-primary {
+    border: 1px solid hsl(var(--primary) / 0.4);
+    box-shadow: inset 0 0 10px hsl(var(--primary) / 0.1), 0 0 10px hsl(var(--primary) / 0.2);
+  }
+
+  .border-glow-accent {
+    border: 1px solid hsl(var(--accent) / 0.4);
+    box-shadow: inset 0 0 8px hsl(var(--accent) / 0.1), 0 0 8px hsl(var(--accent) / 0.2);
+  }
+}
+
+/* Professional Keyframe Animations */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  70% {
+    transform: scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 5px hsl(var(--primary) / 0.5);
+  }
+  50% {
+    box-shadow: 0 0 20px hsl(var(--primary) / 0.8), 0 0 30px hsl(var(--primary) / 0.4);
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes slideInStagger {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes odScan {
+  0% {
+    top: 0%;
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    top: 100%;
+    opacity: 0;
+  }
+}
+
+@keyframes odFlow {
+  0% {
+    left: 0%;
+    opacity: 0;
+  }
+  8% {
+    opacity: 1;
+  }
+  92% {
+    opacity: 1;
+  }
+  100% {
+    left: calc(100% - 8px);
+    opacity: 0;
+  }
+}
+
+.od-flow-dot {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  background: rgb(var(--od-accent));
+  box-shadow: 0 0 12px rgb(var(--od-accent) / 0.8);
+  animation: odFlow 3.2s linear infinite;
+}
+
+@keyframes odPing {
+  75%, 100% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+}
+
+/* Scroll-based animations */
+@media (prefers-reduced-motion: no-preference) {
+  .scroll-fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  }
+
+  .scroll-fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Respect user's motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Landing page atmosphere: restrained grid + dust-like stars behind the glass shell. */
+.revamp-hero-grid {
+  background-image:
+    linear-gradient(rgba(165, 243, 252, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(165, 243, 252, 0.045) 1px, transparent 1px);
+  background-size: 72px 72px;
+  -webkit-mask-image: radial-gradient(ellipse at center, black 15%, transparent 76%);
+  mask-image: radial-gradient(ellipse at center, black 15%, transparent 76%);
+}
+
+.revamp-stars {
+  background-image:
+    radial-gradient(circle at 16% 28%, rgba(255, 255, 255, 0.7) 0 1px, transparent 1.5px),
+    radial-gradient(circle at 74% 22%, rgba(165, 243, 252, 0.6) 0 1px, transparent 1.5px),
+    radial-gradient(circle at 61% 70%, rgba(196, 181, 253, 0.65) 0 1px, transparent 1.5px),
+    radial-gradient(circle at 32% 78%, rgba(255, 255, 255, 0.42) 0 1px, transparent 1.5px),
+    radial-gradient(circle at 88% 58%, rgba(255, 255, 255, 0.45) 0 1px, transparent 1.5px);
+  background-size: 280px 240px, 360px 300px, 420px 360px, 320px 280px, 500px 420px;
+  animation: revamp-drift 18s linear infinite;
+}
+
+@keyframes revamp-drift {
+  from { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(-12px, 8px, 0); }
+  to { transform: translate3d(0, 0, 0); }
+}

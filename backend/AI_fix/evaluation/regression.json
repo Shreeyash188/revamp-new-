@@ -1,0 +1,902 @@
+[
+  {
+    "id": "java-01-exact",
+    "file": "sample.java",
+    "source": "cookie.setSecure(false);\n",
+    "edits": [
+      {
+        "search": "cookie.setSecure(false);",
+        "replace": "cookie.setSecure(true);"
+      }
+    ],
+    "expected": "cookie.setSecure(true);\n"
+  },
+  {
+    "id": "java-01-crlf",
+    "file": "sample.java",
+    "source": "    cookie.setSecure(false);\r\n",
+    "edits": [
+      {
+        "search": "cookie.setSecure(false);",
+        "replace": "cookie.setSecure(true);"
+      }
+    ],
+    "expected": "    cookie.setSecure(true);\n"
+  },
+  {
+    "id": "java-01-ambiguous",
+    "file": "sample.java",
+    "source": "cookie.setSecure(false);\ncookie.setSecure(false);\n",
+    "edits": [
+      {
+        "search": "cookie.setSecure(false);",
+        "replace": "cookie.setSecure(true);"
+      }
+    ],
+    "expected": "ambiguous"
+  },
+  {
+    "id": "java-01-missing",
+    "file": "sample.java",
+    "source": null,
+    "edits": [],
+    "expected": "404"
+  },
+  {
+    "id": "java-01-abstain",
+    "file": "sample.java",
+    "source": "cookie.setSecure(true);\n",
+    "edits": [],
+    "expected": "no_fix"
+  },
+  {
+    "id": "java-02-exact",
+    "file": "sample.java",
+    "source": "cookie.setHttpOnly(false);\n",
+    "edits": [
+      {
+        "search": "cookie.setHttpOnly(false);",
+        "replace": "cookie.setHttpOnly(true);"
+      }
+    ],
+    "expected": "cookie.setHttpOnly(true);\n"
+  },
+  {
+    "id": "java-02-crlf",
+    "file": "sample.java",
+    "source": "    cookie.setHttpOnly(false);\r\n",
+    "edits": [
+      {
+        "search": "cookie.setHttpOnly(false);",
+        "replace": "cookie.setHttpOnly(true);"
+      }
+    ],
+    "expected": "    cookie.setHttpOnly(true);\n"
+  },
+  {
+    "id": "java-02-ambiguous",
+    "file": "sample.java",
+    "source": "cookie.setHttpOnly(false);\ncookie.setHttpOnly(false);\n",
+    "edits": [
+      {
+        "search": "cookie.setHttpOnly(false);",
+        "replace": "cookie.setHttpOnly(true);"
+      }
+    ],
+    "expected": "ambiguous"
+  },
+  {
+    "id": "java-02-missing",
+    "file": "sample.java",
+    "source": null,
+    "edits": [],
+    "expected": "404"
+  },
+  {
+    "id": "java-02-abstain",
+    "file": "sample.java",
+    "source": "cookie.setHttpOnly(true);\n",
+    "edits": [],
+    "expected": "no_fix"
+  },
+  {
+    "id": "java-03-exact",
+    "file": "sample.java",
+    "source": "factory.setExpandEntityReferences(true);\n",
+    "edits": [
+      {
+        "search": "factory.setExpandEntityReferences(true);",
+        "replace": "factory.setExpandEntityReferences(false);"
+      }
+    ],
+    "expected": "factory.setExpandEntityReferences(false);\n"
+  },
+  {
+    "id": "java-03-crlf",
+    "file": "sample.java",
+    "source": "    factory.setExpandEntityReferences(true);\r\n",
+    "edits": [
+      {
+        "search": "factory.setExpandEntityReferences(true);",
+        "replace": "factory.setExpandEntityReferences(false);"
+      }
+    ],
+    "expected": "    factory.setExpandEntityReferences(false);\n"
+  },
+  {
+    "id": "java-03-ambiguous",
+    "file": "sample.java",
+    "source": "factory.setExpandEntityReferences(true);\nfactory.setExpandEntityReferences(true);\n",
+    "edits": [
+      {
+        "search": "factory.setExpandEntityReferences(true);",
+        "replace": "factory.setExpandEntityReferences(false);"
+      }
+    ],
+    "expected": "ambiguous"
+  },
+  {
+    "id": "java-03-missing",
+    "file": "sample.java",
+    "source": null,
+    "edits": [],
+    "expected": "404"
+  },
+  {
+    "id": "java-03-abstain",
+    "file": "sample.java",
+    "source": "factory.setExpandEntityReferences(false);\n",
+    "edits": [],
+    "expected": "no_fix"
+  },
+  {
+    "id": "java-04-exact",
+    "file": "sample.java",
+    "source": "factory.setXIncludeAware(true);\n",
+    "edits": [
+      {
+        "search": "factory.setXIncludeAware(true);",
+        "replace": "factory.setXIncludeAware(false);"
+      }
+    ],
+    "expected": "factory.setXIncludeAware(false);\n"
+  },
+  {
+    "id": "java-04-crlf",
+    "file": "sample.java",
+    "source": "    factory.setXIncludeAware(true);\r\n",
+    "edits": [
+      {
+        "search": "factory.setXIncludeAware(true);",
+        "replace": "factory.setXIncludeAware(false);"
+      }
+    ],
+    "expected": "    factory.setXIncludeAware(false);\n"
+  },
+  {
+    "id": "java-04-ambiguous",
+    "file": "sample.java",
+    "source": "factory.setXIncludeAware(true);\nfactory.setXIncludeAware(true);\n",
+    "edits": [
+      {
+        "search": "factory.setXIncludeAware(true);",
+        "replace": "factory.setXIncludeAware(false);"
+      }
+    ],
+    "expected": "ambiguous"
+  },
+  {
+    "id": "java-04-missing",
+    "file": "sample.java",
+    "source": null,
+    "edits": [],
+    "expected": "404"
+  },
+  {
+    "id": "java-04-abstain",
+    "file": "sample.java",
+    "source": "factory.setXIncludeAware(false);\n",
+    "edits": [],
+    "expected": "no_fix"
+  },
+  {
+    "id": "java-05-exact",
+    "file": "sample.java",
+    "source": "connection.setConnectTimeout(0);\n",
+    "edits": [
+      {
+        "search": "connection.setConnectTimeout(0);",
+        "replace": "connection.setConnectTimeout(5000);"
+      }
+    ],
+    "expected": "connection.setConnectTimeout(5000);\n"
+  },
+  {
+    "id": "java-05-crlf",
+    "file": "sample.java",
+    "source": "    connection.setConnectTimeout(0);\r\n",
+    "edits": [
+      {
+        "search": "connection.setConnectTimeout(0);",
+        "replace": "connection.setConnectTimeout(5000);"
+      }
+    ],
+    "expected": "    connection.setConnectTimeout(5000);\n"
+  },
+  {
+    "id": "java-05-ambiguous",
+    "file": "sample.java",
+    "source": "connection.setConnectTimeout(0);\nconnection.setConnectTimeout(0);\n",
+    "edits": [
+      {
+        "search": "connection.setConnectTimeout(0);",
+        "replace": "connection.setConnectTimeout(5000);"
+      }
+    ],
+    "expected": "ambiguous"
+  },
+  {
+    "id": "java-05-missing",
+    "file": "sample.java",
+    "source": null,
+    "edits": [],
+    "expected": "404"
+  },
+  {
+    "id": "java-05-abstain",
+    "file": "sample.java",
+    "source": "connection.setConnectTimeout(5000);\n",
+    "edits": [],
+    "expected": "no_fix"
+  },
+  {
+    "id": "java-06-exact",
+    "file": "sample.java",
+    "source": "connection.setReadTimeout(0);\n",
+    "edits": [
+      {
+        "search": "connection.setReadTimeout(0);",
+        "replace": "connection.setReadTimeout(10000);"
+      }
+    ],
+    "expected": "connection.setReadTimeout(10000);\n"
+  },
+  {
+    "id": "java-06-crlf",
+    "file": "sample.java",
+    "source": "    connection.setReadTimeout(0);\r\n",
+    "edits": [
+      {
+        "search": "connection.setReadTimeout(0);",
+        "replace": "connection.setReadTimeout(10000);"
+      }
+    ],
+    "expected": "    connection.setReadTimeout(10000);\n"
+  },
+  {
+    "id": "java-06-ambiguous",
+    "file": "sample.java",
+    "source": "connection.setReadTimeout(0);\nconnection.setReadTimeout(0);\n",
+    "edits": [
+      {
+        "search": "connection.setReadTimeout(0);",
+        "replace": "connection.setReadTimeout(10000);"
+      }
+    ],
+    "expected": "ambiguous"
+  },
+  {
+    "id": "java-06-missing",
+    "file": "sample.java",
+    "source": null,
+    "edits": [],
+    "expected": "404"
+  },
+  {
+    "id": "java-06-abstain",
+    "file": "sample.java",
+    "source": "connection.setReadTimeout(10000);\n",
+    "edits": [],
+    "expected": "no_fix"
+  },
+  {
+    "id": "py-07-exact",
+    "file": "sample.py",
+    "source": "debug = True\n",
+    "edits": [
+      {
+        "search": "debug = True",
+        "replace": "debug = False"
+      }
+    ],
+    "expected": "debug = False\n"
+  },
+  {
+    "id": "py-07-crlf",
+    "file": "sample.py",
+    "source": "    debug = True\r\n",
+    "edits": [
+      {
+        "search": "debug = True",
+        "replace": "debug = False"
+      }
+    ],
+    "expected": "    debug = False\n"
+  },
+  {
+    "id": "py-07-ambiguous",
+    "file": "sample.py",
+    "source": "debug = True\ndebug = True\n",
+    "edits": [
+      {
+        "search": "debug = True",
+        "replace": "debug = False"
+      }
+    ],
+    "expected": "ambiguous"
+  },
+  {
+    "id": "py-07-missing",
+    "file": "sample.py",
+    "source": null,
+    "edits": [],
+    "expected": "404"
+  },
+  {
+    "id": "py-07-abstain",
+    "file": "sample.py",
+    "source": "debug = False\n",
+    "edits": [],
+    "expected": "no_fix"
+  },
+  {
+    "id": "py-08-exact",
+    "file": "sample.py",
+    "source": "response = requests.get(url, verify=False)\n",
+    "edits": [
+      {
+        "search": "response = requests.get(url, verify=False)",
+        "replace": "response = requests.get(url, verify=True)"
+      }
+    ],
+    "expected": "response = requests.get(url, verify=True)\n"
+  },
+  {
+    "id": "py-08-crlf",
+    "file": "sample.py",
+    "source": "    response = requests.get(url, verify=False)\r\n",
+    "edits": [
+      {
+        "search": "response = requests.get(url, verify=False)",
+        "replace": "response = requests.get(url, verify=True)"
+      }
+    ],
+    "expected": "    response = requests.get(url, verify=True)\n"
+  },
+  {
+    "id": "py-08-ambiguous",
+    "file": "sample.py",
+    "source": "response = requests.get(url, verify=False)\nresponse = requests.get(url, verify=False)\n",
+    "edits": [
+      {
+        "search": "response = requests.get(url, verify=False)",
+        "replace": "response = requests.get(url, verify=True)"
+      }
+    ],
+    "expected": "ambiguous"
+  },
+  {
+    "id": "py-08-missing",
+    "file": "sample.py",
+    "source": null,
+    "edits": [],
+    "expected": "404"
+  },
+  {
+    "id": "py-08-abstain",
+    "file": "sample.py",
+    "source": "response = requests.get(url, verify=True)\n",
+    "edits": [],
+    "expected": "no_fix"
+  },
+  {
+    "id": "py-09-exact",
+    "file": "sample.py",
+    "source": "data = yaml.unsafe_load(stream)\n",
+    "edits": [
+      {
+        "search": "data = yaml.unsafe_load(stream)",
+        "replace": "data = yaml.safe_load(stream)"
+      }
+    ],
+    "expected": "data = yaml.safe_load(stream)\n"
+  },
+  {
+    "id": "py-09-crlf",
+    "file": "sample.py",
+    "source": "    data = yaml.unsafe_load(stream)\r\n",
+    "edits": [
+      {
+        "search": "data = yaml.unsafe_load(stream)",
+        "replace": "data = yaml.safe_load(stream)"
+      }
+    ],
+    "expected": "    data = yaml.safe_load(stream)\n"
+  },
+  {
+    "id": "py-09-ambiguous",
+    "file": "sample.py",
+    "source": "data = yaml.unsafe_load(stream)\ndata = yaml.unsafe_load(stream)\n",
+    "edits": [
+      {
+        "search": "data = yaml.unsafe_load(stream)",
+        "replace": "data = yaml.safe_load(stream)"
+      }
+    ],
+    "expected": "ambiguous"
+  },
+  {
+    "id": "py-09-missing",
+    "file": "sample.py",
+    "source": null,
+    "edits": [],
+    "expected": "404"
+  },
+  {
+    "id": "py-09-abstain",
+    "file": "sample.py",
+    "source": "data = yaml.safe_load(stream)\n",
+    "edits": [],
+    "expected": "no_fix"
+  },
+  {
+    "id": "py-10-exact",
+    "file": "sample.py",
+    "source": "os.chmod(path, 0o777)\n",
+    "edits": [
+      {
+        "search": "os.chmod(path, 0o777)",
+        "replace": "os.chmod(path, 0o600)"
+      }
+    ],
+    "expected": "os.chmod(path, 0o600)\n"
+  },
+  {
+    "id": "py-10-crlf",
+    "file": "sample.py",
+    "source": "    os.chmod(path, 0o777)\r\n",
+    "edits": [
+      {
+        "search": "os.chmod(path, 0o777)",
+        "replace": "os.chmod(path, 0o600)"
+      }
+    ],
+    "expected": "    os.chmod(path, 0o600)\n"
+  },
+  {
+    "id": "py-10-ambiguous",
+    "file": "sample.py",
+    "source": "os.chmod(path, 0o777)\nos.chmod(path, 0o777)\n",
+    "edits": [
+      {
+        "search": "os.chmod(path, 0o777)",
+        "replace": "os.chmod(path, 0o600)"
+      }
+    ],
+    "expected": "ambiguous"
+  },
+  {
+    "id": "py-10-missing",
+    "file": "sample.py",
+    "source": null,
+    "edits": [],
+    "expected": "404"
+  },
+  {
+    "id": "py-10-abstain",
+    "file": "sample.py",
+    "source": "os.chmod(path, 0o600)\n",
+    "edits": [],
+    "expected": "no_fix"
+  },
+  {
+    "id": "js-11-exact",
+    "file": "sample.js",
+    "source": "node.innerHTML = text;\n",
+    "edits": [
+      {
+        "search": "node.innerHTML = text;",
+        "replace": "node.textContent = text;"
+      }
+    ],
+    "expected": "node.textContent = text;\n"
+  },
+  {
+    "id": "js-11-crlf",
+    "file": "sample.js",
+    "source": "    node.innerHTML = text;\r\n",
+    "edits": [
+      {
+        "search": "node.innerHTML = text;",
+        "replace": "node.textContent = text;"
+      }
+    ],
+    "expected": "    node.textContent = text;\n"
+  },
+  {
+    "id": "js-11-ambiguous",
+    "file": "sample.js",
+    "source": "node.innerHTML = text;\nnode.innerHTML = text;\n",
+    "edits": [
+      {
+        "search": "node.innerHTML = text;",
+        "replace": "node.textContent = text;"
+      }
+    ],
+    "expected": "ambiguous"
+  },
+  {
+    "id": "js-11-missing",
+    "file": "sample.js",
+    "source": null,
+    "edits": [],
+    "expected": "404"
+  },
+  {
+    "id": "js-11-abstain",
+    "file": "sample.js",
+    "source": "node.textContent = text;\n",
+    "edits": [],
+    "expected": "no_fix"
+  },
+  {
+    "id": "js-12-exact",
+    "file": "sample.js",
+    "source": "options.rejectUnauthorized = false;\n",
+    "edits": [
+      {
+        "search": "options.rejectUnauthorized = false;",
+        "replace": "options.rejectUnauthorized = true;"
+      }
+    ],
+    "expected": "options.rejectUnauthorized = true;\n"
+  },
+  {
+    "id": "js-12-crlf",
+    "file": "sample.js",
+    "source": "    options.rejectUnauthorized = false;\r\n",
+    "edits": [
+      {
+        "search": "options.rejectUnauthorized = false;",
+        "replace": "options.rejectUnauthorized = true;"
+      }
+    ],
+    "expected": "    options.rejectUnauthorized = true;\n"
+  },
+  {
+    "id": "js-12-ambiguous",
+    "file": "sample.js",
+    "source": "options.rejectUnauthorized = false;\noptions.rejectUnauthorized = false;\n",
+    "edits": [
+      {
+        "search": "options.rejectUnauthorized = false;",
+        "replace": "options.rejectUnauthorized = true;"
+      }
+    ],
+    "expected": "ambiguous"
+  },
+  {
+    "id": "js-12-missing",
+    "file": "sample.js",
+    "source": null,
+    "edits": [],
+    "expected": "404"
+  },
+  {
+    "id": "js-12-abstain",
+    "file": "sample.js",
+    "source": "options.rejectUnauthorized = true;\n",
+    "edits": [],
+    "expected": "no_fix"
+  },
+  {
+    "id": "js-13-exact",
+    "file": "sample.js",
+    "source": "options.httpOnly = false;\n",
+    "edits": [
+      {
+        "search": "options.httpOnly = false;",
+        "replace": "options.httpOnly = true;"
+      }
+    ],
+    "expected": "options.httpOnly = true;\n"
+  },
+  {
+    "id": "js-13-crlf",
+    "file": "sample.js",
+    "source": "    options.httpOnly = false;\r\n",
+    "edits": [
+      {
+        "search": "options.httpOnly = false;",
+        "replace": "options.httpOnly = true;"
+      }
+    ],
+    "expected": "    options.httpOnly = true;\n"
+  },
+  {
+    "id": "js-13-ambiguous",
+    "file": "sample.js",
+    "source": "options.httpOnly = false;\noptions.httpOnly = false;\n",
+    "edits": [
+      {
+        "search": "options.httpOnly = false;",
+        "replace": "options.httpOnly = true;"
+      }
+    ],
+    "expected": "ambiguous"
+  },
+  {
+    "id": "js-13-missing",
+    "file": "sample.js",
+    "source": null,
+    "edits": [],
+    "expected": "404"
+  },
+  {
+    "id": "js-13-abstain",
+    "file": "sample.js",
+    "source": "options.httpOnly = true;\n",
+    "edits": [],
+    "expected": "no_fix"
+  },
+  {
+    "id": "ts-14-exact",
+    "file": "sample.ts",
+    "source": "const secure: boolean = false;\n",
+    "edits": [
+      {
+        "search": "const secure: boolean = false;",
+        "replace": "const secure: boolean = true;"
+      }
+    ],
+    "expected": "const secure: boolean = true;\n"
+  },
+  {
+    "id": "ts-14-crlf",
+    "file": "sample.ts",
+    "source": "    const secure: boolean = false;\r\n",
+    "edits": [
+      {
+        "search": "const secure: boolean = false;",
+        "replace": "const secure: boolean = true;"
+      }
+    ],
+    "expected": "    const secure: boolean = true;\n"
+  },
+  {
+    "id": "ts-14-ambiguous",
+    "file": "sample.ts",
+    "source": "const secure: boolean = false;\nconst secure: boolean = false;\n",
+    "edits": [
+      {
+        "search": "const secure: boolean = false;",
+        "replace": "const secure: boolean = true;"
+      }
+    ],
+    "expected": "ambiguous"
+  },
+  {
+    "id": "ts-14-missing",
+    "file": "sample.ts",
+    "source": null,
+    "edits": [],
+    "expected": "404"
+  },
+  {
+    "id": "ts-14-abstain",
+    "file": "sample.ts",
+    "source": "const secure: boolean = true;\n",
+    "edits": [],
+    "expected": "no_fix"
+  },
+  {
+    "id": "ts-15-exact",
+    "file": "sample.ts",
+    "source": "const mode: number = 0o666;\n",
+    "edits": [
+      {
+        "search": "const mode: number = 0o666;",
+        "replace": "const mode: number = 0o600;"
+      }
+    ],
+    "expected": "const mode: number = 0o600;\n"
+  },
+  {
+    "id": "ts-15-crlf",
+    "file": "sample.ts",
+    "source": "    const mode: number = 0o666;\r\n",
+    "edits": [
+      {
+        "search": "const mode: number = 0o666;",
+        "replace": "const mode: number = 0o600;"
+      }
+    ],
+    "expected": "    const mode: number = 0o600;\n"
+  },
+  {
+    "id": "ts-15-ambiguous",
+    "file": "sample.ts",
+    "source": "const mode: number = 0o666;\nconst mode: number = 0o666;\n",
+    "edits": [
+      {
+        "search": "const mode: number = 0o666;",
+        "replace": "const mode: number = 0o600;"
+      }
+    ],
+    "expected": "ambiguous"
+  },
+  {
+    "id": "ts-15-missing",
+    "file": "sample.ts",
+    "source": null,
+    "edits": [],
+    "expected": "404"
+  },
+  {
+    "id": "ts-15-abstain",
+    "file": "sample.ts",
+    "source": "const mode: number = 0o600;\n",
+    "edits": [],
+    "expected": "no_fix"
+  },
+  {
+    "id": "ts-16-exact",
+    "file": "sample.ts",
+    "source": "const timeoutMs: number = 0;\n",
+    "edits": [
+      {
+        "search": "const timeoutMs: number = 0;",
+        "replace": "const timeoutMs: number = 5000;"
+      }
+    ],
+    "expected": "const timeoutMs: number = 5000;\n"
+  },
+  {
+    "id": "ts-16-crlf",
+    "file": "sample.ts",
+    "source": "    const timeoutMs: number = 0;\r\n",
+    "edits": [
+      {
+        "search": "const timeoutMs: number = 0;",
+        "replace": "const timeoutMs: number = 5000;"
+      }
+    ],
+    "expected": "    const timeoutMs: number = 5000;\n"
+  },
+  {
+    "id": "ts-16-ambiguous",
+    "file": "sample.ts",
+    "source": "const timeoutMs: number = 0;\nconst timeoutMs: number = 0;\n",
+    "edits": [
+      {
+        "search": "const timeoutMs: number = 0;",
+        "replace": "const timeoutMs: number = 5000;"
+      }
+    ],
+    "expected": "ambiguous"
+  },
+  {
+    "id": "ts-16-missing",
+    "file": "sample.ts",
+    "source": null,
+    "edits": [],
+    "expected": "404"
+  },
+  {
+    "id": "ts-16-abstain",
+    "file": "sample.ts",
+    "source": "const timeoutMs: number = 5000;\n",
+    "edits": [],
+    "expected": "no_fix"
+  },
+  {
+    "id": "go-17-exact",
+    "file": "sample.go",
+    "source": "config.InsecureSkipVerify = true\n",
+    "edits": [
+      {
+        "search": "config.InsecureSkipVerify = true",
+        "replace": "config.InsecureSkipVerify = false"
+      }
+    ],
+    "expected": "config.InsecureSkipVerify = false\n"
+  },
+  {
+    "id": "go-17-crlf",
+    "file": "sample.go",
+    "source": "    config.InsecureSkipVerify = true\r\n",
+    "edits": [
+      {
+        "search": "config.InsecureSkipVerify = true",
+        "replace": "config.InsecureSkipVerify = false"
+      }
+    ],
+    "expected": "    config.InsecureSkipVerify = false\n"
+  },
+  {
+    "id": "go-17-ambiguous",
+    "file": "sample.go",
+    "source": "config.InsecureSkipVerify = true\nconfig.InsecureSkipVerify = true\n",
+    "edits": [
+      {
+        "search": "config.InsecureSkipVerify = true",
+        "replace": "config.InsecureSkipVerify = false"
+      }
+    ],
+    "expected": "ambiguous"
+  },
+  {
+    "id": "go-17-missing",
+    "file": "sample.go",
+    "source": null,
+    "edits": [],
+    "expected": "404"
+  },
+  {
+    "id": "go-17-abstain",
+    "file": "sample.go",
+    "source": "config.InsecureSkipVerify = false\n",
+    "edits": [],
+    "expected": "no_fix"
+  },
+  {
+    "id": "rb-18-exact",
+    "file": "sample.rb",
+    "source": "settings.show_exceptions = true\n",
+    "edits": [
+      {
+        "search": "settings.show_exceptions = true",
+        "replace": "settings.show_exceptions = false"
+      }
+    ],
+    "expected": "settings.show_exceptions = false\n"
+  },
+  {
+    "id": "rb-18-crlf",
+    "file": "sample.rb",
+    "source": "    settings.show_exceptions = true\r\n",
+    "edits": [
+      {
+        "search": "settings.show_exceptions = true",
+        "replace": "settings.show_exceptions = false"
+      }
+    ],
+    "expected": "    settings.show_exceptions = false\n"
+  },
+  {
+    "id": "rb-18-ambiguous",
+    "file": "sample.rb",
+    "source": "settings.show_exceptions = true\nsettings.show_exceptions = true\n",
+    "edits": [
+      {
+        "search": "settings.show_exceptions = true",
+        "replace": "settings.show_exceptions = false"
+      }
+    ],
+    "expected": "ambiguous"
+  },
+  {
+    "id": "rb-18-missing",
+    "file": "sample.rb",
+    "source": null,
+    "edits": [],
+    "expected": "404"
+  },
+  {
+    "id": "rb-18-abstain",
+    "file": "sample.rb",
+    "source": "settings.show_exceptions = false\n",
+    "edits": [],
+    "expected": "no_fix"
+  }
+]

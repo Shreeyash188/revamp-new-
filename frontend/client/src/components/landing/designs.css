@@ -1,0 +1,101 @@
+.rv-compare {height:100dvh;display:grid;grid-template-rows:54px 1fr;background:#171719;color:white}
+.rv-compare nav {display:flex;align-items:center;justify-content:center;gap:6px;font:600 14px "Inter Variable",sans-serif}
+.rv-compare :is(button,a,select) {padding:7px;border-radius:6px;background:#29292e;cursor:pointer}
+.rv-compare :is(button,a,select):hover {background:#474751}
+.rv-compare iframe {width:100%;height:100%;border:none}
+.rv:is(.skate,.meadow,.pocket) .rv-bar {height:82px}
+.rv:is(.skate,.meadow,.pocket) .rv-actions {gap:23px}
+.rv:is(.skate,.meadow,.pocket) .rv-actions .rv-btn {height:52px;font-size:16px}
+.rv:is(.skate,.meadow,.pocket) .rv-actions .primary {box-shadow:none;border:0}
+.rv:is(.skate,.meadow,.pocket) .primary:hover {transform:translateY(-3px)}
+.rv:is(.skate,.meadow,.pocket) .rv-strip svg {color:var(--lime)}
+.rv:is(.skate,.meadow,.pocket) .rv-demo {--paper:#fff;--ink:#151416;--soft:#cecad7;--blue:var(--lime)}
+
+/* Kickflip */
+.rv.skate {--ink:#151312;--paper:#fff3de;--lavender:var(--paper);--lime:#ff674b;--blue:#ac290e}
+.skate .rv-brand,.skate .rv-block h2 {text-transform:uppercase;font-style:italic;font-weight:1000}
+.skate .rv-brand svg {color:#ef2b12}
+.skate .rv-btn {border-radius:0;transform:skew(-6deg)}
+.skate header .rv-btn:hover {background:var(--ink);color:var(--paper)}
+.skate .primary {background:var(--ink);color:var(--paper)}
+.skate .primary:hover {background:#b4200a}
+.kick {display:grid;grid-template-columns:51% 49%;align-items:center;padding:2.9vw 0 3.5vw}
+.kick h1 {font:950 min(9.45vw,142px)/.86 "Inter Variable",sans-serif;text-transform:uppercase;letter-spacing:-.055em;word-spacing:.055em;white-space:nowrap;transform:rotate(-5deg) skew(-10deg) scaleX(.81);transform-origin:left bottom}
+.kick em {font-style:normal;color:#ea2a13}
+.kick p {font-size:clamp(17px,1.5vw,22px);letter-spacing:-.03em;font-weight:530;max-width:min(87%,480px);margin:32px 0 26px;color:var(--ink)}
+.kick img {width:104%;max-width:none;transform:rotate(3deg)}
+.skate .rv-strip {border-block:10px solid;background:repeating-conic-gradient(#151312 0 25%,#fff3de 0 50%) 0 0/24px 24px;border:0;padding:12px 0}
+.skate .rv-strip a {background:var(--ink);flex:1;justify-content:center;font-weight:750;gap:12px;white-space:nowrap;padding:22px 0;font-size:clamp(15px,1.45vw,24px)}
+.skate .rv-strip a:hover {transform:none;color:var(--paper);background:#b4200a}
+.skate .rv-steps span {border-radius:0;background:var(--ink);color:var(--paper)}
+.skate .rv-demo {border-radius:0}
+
+/* Open Air */
+.rv.meadow {--paper:#fffdf1;--ink:#103e35;--lavender:#eef9e7;--lime:#fede91;--soft:#2f5249;--blue:#206141}
+.meadow header {background:none;position:absolute;width:100%}
+.meadow header .rv-bar {border:0}
+.meadow .rv-brand,.meadow h2,.open-air h1 {font-family:Georgia,"Times New Roman",serif}
+.meadow .rv-brand {letter-spacing:-.055em;font-weight:700}
+.meadow header .rv-btn {border:1px solid;height:40px}
+.open-air {text-align:center;position:relative;isolation:isolate;padding:clamp(123px,9vw,220px) 0 max(30vw,330px);background:#83d4dc;min-height:56.28vw}
+.open-air:before {content:"";position:absolute;inset:0;z-index:-1;background:url('./meadow.png') 85% bottom/cover no-repeat}
+.open-air h1 {font-size:clamp(57px,7.25vw,145px);letter-spacing:-.068em;line-height:1.04;font-weight:400}
+.open-air p {font:500 clamp(17px,1.3vw,22px)/1.5 "Inter Variable",sans-serif;letter-spacing:-.02em;width:min(90%,530px);margin:18px auto 24px;text-wrap:balance;color:#15382f}
+.open-air .rv-actions {justify-content:center}
+.open-air .primary {background:var(--ink);color:white}
+.open-air .rv-actions a.rv-btn {padding:0 20px;background:#fffef0e6}
+.meadow .rv-strip a {font-family:Georgia,serif;font-weight:400;font-style:italic}
+.meadow .rv-strip svg {display:none}
+.meadow .rv-block h2 {font-weight:400;letter-spacing:-.045em}
+.meadow .rv-steps span {transform:none;border-width:1px}
+
+/* Pocket Mode */
+.rv.pocket {--ink:#0b1bce;--paper:#eef1fb;--lavender:#eef1fb;--lime:#d4ff20;--soft:#16225a;--blue:#0a18c4}
+.pocket header .rv-bar {border:0}
+.pocket .rv-brand {font:750 28px "Space Grotesk Variable",sans-serif;letter-spacing:-.065em}
+.pocket header .rv-btn {background:var(--ink);color:white;height:43px}
+.pocket header .rv-btn:hover {background:#050f78}
+.handheld {position:relative;text-align:center;padding:1.5vw 0 3vw}
+.handheld h1 {white-space:nowrap;text-transform:uppercase;font:970 min(13vw,195px)/.91 "Inter Variable",sans-serif;letter-spacing:-.055em;word-spacing:.05em;transform:skew(-10deg);margin-left:-.04em}
+.handheld img {position:relative;width:50%;margin:-5% auto 1%;filter:drop-shadow(0 25px 15px #0b1bce30);pointer-events:none}
+.handheld-controls {position:relative;display:flex;align-items:center;justify-content:space-between;text-align:left}
+.handheld p {font-size:clamp(16px,1.42vw,22px);font-weight:560;letter-spacing:-.035em;line-height:1.32}
+.handheld .rv-actions .primary {color:#080b34}
+.handheld .rv-actions a.rv-btn {background:var(--ink);color:white;padding:0 22px}
+.pocket .rv-strip a {font-weight:600;font-style:italic}
+.pocket .rv-block h2 {font-weight:900;font-style:italic;text-transform:uppercase}
+.pocket .rv-steps span {transform:none;background:var(--lime)}
+@media(max-width:1000px){
+  .rv:is(.skate,.meadow,.pocket) .rv-actions .rv-btn {font-size:14px;height:46px;padding-inline:14px}
+  .rv:is(.skate,.meadow,.pocket) .rv-actions {gap:12px}
+  .kick {padding:7vw 0}
+  .kick p {font-size:16px;margin:20px 0}
+  .handheld img {width:56%}
+}
+@media(max-width:800px){
+  .rv:is(.skate,.meadow,.pocket) .rv-bar {height:69px}
+  .rv:is(.skate,.meadow,.pocket) .rv-brand {font-size:23px}
+  .rv:is(.skate,.meadow,.pocket) .rv-actions {justify-content:center;flex-wrap:wrap}
+  .kick {grid-template-columns:1fr;text-align:center;padding:76px 0 28px}
+  .kick h1 {font-size:min(16.2vw,105px);transform-origin:center;transform:rotate(-5deg) skew(-10deg) scaleX(.84)}
+  .kick p {margin:30px auto 19px;max-width:410px}
+  .kick img {width:min(93%,420px);margin:28px auto 0}
+  .skate .rv-strip {gap:0}
+  .skate .rv-strip a {font-size:13px;gap:6px;padding:12px 0}
+  .open-air {padding:108px 0 340px}
+  .open-air:before {background-size:1000px auto;background-position:98% bottom;mask-image:linear-gradient(transparent calc(100% - 564px),black calc(100% - 375px))}
+  .open-air h1 {font-size:clamp(50px,11vw,74px)}
+  .open-air em {display:block}
+  .open-air p {font-size:16px}
+  .handheld {padding:34px 0 46px}
+  .handheld h1 {white-space:normal;font-size:min(21vw,140px);line-height:.82}
+  .handheld img {width:min(96%,456px);margin:-5% auto 5%}
+  .handheld-controls {flex-direction:column;text-align:center;gap:23px}
+}
+@media(max-width:410px){
+  .rv:is(.skate,.meadow,.pocket) .rv-actions {gap:8px}
+  .rv:is(.skate,.meadow,.pocket) .rv-actions .rv-btn {padding-inline:10px;font-size:13px;gap:5px}
+  .rv:is(.skate,.meadow,.pocket) .rv-actions svg {width:16px}
+  .open-air {padding-bottom:310px}
+  .open-air:before {background-size:875px auto}
+}

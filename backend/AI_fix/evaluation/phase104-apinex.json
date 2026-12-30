@@ -1,0 +1,49 @@
+{
+  "provider": "Apinex",
+  "model": "free/deepseek-v4.1-flash",
+  "rows": [
+    {
+      "category": "session",
+      "matched": true,
+      "status": "unverified",
+      "checks": {
+        "syntax": "pass",
+        "source_contract": "pass",
+        "finding_removed": "pass",
+        "no_new_findings": "pass"
+      },
+      "outcomes": [
+        "passed"
+      ],
+      "http": 200,
+      "seconds": 5.235
+    },
+    {
+      "category": "sort",
+      "matched": false,
+      "status": "no_fix",
+      "checks": {},
+      "outcomes": [
+        "parse"
+      ],
+      "http": 200,
+      "seconds": 12.656
+    },
+    {
+      "category": "upload",
+      "matched": true,
+      "status": "unverified",
+      "checks": {
+        "syntax": "pass",
+        "source_contract": "pass",
+        "finding_removed": "pass",
+        "no_new_findings": "pass"
+      },
+      "outcomes": [
+        "passed"
+      ],
+      "http": 200,
+      "seconds": 7.125
+    }
+  ]
+}

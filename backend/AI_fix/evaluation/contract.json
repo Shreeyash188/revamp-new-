@@ -1,0 +1,266 @@
+{
+  "request": {
+    "$defs": {
+      "Vulnerability": {
+        "properties": {
+          "scanner": {
+            "title": "Scanner",
+            "type": "string"
+          },
+          "rule_id": {
+            "title": "Rule Id",
+            "type": "string"
+          },
+          "severity": {
+            "title": "Severity",
+            "type": "string"
+          },
+          "message": {
+            "title": "Message",
+            "type": "string"
+          },
+          "vulnerability_type": {
+            "title": "Vulnerability Type",
+            "type": "string"
+          },
+          "location": {
+            "$ref": "#/$defs/VulnerabilityLocation"
+          },
+          "code_snippet": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Code Snippet"
+          },
+          "cwe": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Cwe"
+          },
+          "owasp": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Owasp"
+          }
+        },
+        "required": [
+          "scanner",
+          "rule_id",
+          "severity",
+          "message",
+          "vulnerability_type",
+          "location"
+        ],
+        "title": "Vulnerability",
+        "type": "object"
+      },
+      "VulnerabilityLocation": {
+        "properties": {
+          "file": {
+            "title": "File",
+            "type": "string"
+          },
+          "start_line": {
+            "title": "Start Line",
+            "type": "integer"
+          },
+          "end_line": {
+            "title": "End Line",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "file",
+          "start_line",
+          "end_line"
+        ],
+        "title": "VulnerabilityLocation",
+        "type": "object"
+      }
+    },
+    "properties": {
+      "scan_id": {
+        "title": "Scan Id",
+        "type": "string"
+      },
+      "finding_id": {
+        "anyOf": [
+          {
+            "format": "uuid",
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Finding Id"
+      },
+      "vulnerability": {
+        "$ref": "#/$defs/Vulnerability"
+      },
+      "repo_owner": {
+        "title": "Repo Owner",
+        "type": "string"
+      },
+      "repo_name": {
+        "title": "Repo Name",
+        "type": "string"
+      },
+      "file_path": {
+        "title": "File Path",
+        "type": "string"
+      }
+    },
+    "required": [
+      "scan_id",
+      "vulnerability",
+      "repo_owner",
+      "repo_name",
+      "file_path"
+    ],
+    "title": "AIFixRequest",
+    "type": "object"
+  },
+  "response": {
+    "properties": {
+      "success": {
+        "default": false,
+        "title": "Success",
+        "type": "boolean"
+      },
+      "vulnerability_analysis": {
+        "default": "",
+        "title": "Vulnerability Analysis",
+        "type": "string"
+      },
+      "code_analysis": {
+        "default": "",
+        "title": "Code Analysis",
+        "type": "string"
+      },
+      "fix_explanation": {
+        "default": "",
+        "title": "Fix Explanation",
+        "type": "string"
+      },
+      "original_code": {
+        "default": "",
+        "title": "Original Code",
+        "type": "string"
+      },
+      "fixed_code": {
+        "default": "",
+        "title": "Fixed Code",
+        "type": "string"
+      },
+      "changes_made": {
+        "default": [],
+        "items": {
+          "type": "string"
+        },
+        "title": "Changes Made",
+        "type": "array"
+      },
+      "security_improvement": {
+        "default": "",
+        "title": "Security Improvement",
+        "type": "string"
+      },
+      "api_key_used": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Api Key Used"
+      },
+      "status": {
+        "default": "no_fix",
+        "title": "Status",
+        "type": "string"
+      },
+      "diff": {
+        "default": "",
+        "title": "Diff",
+        "type": "string"
+      },
+      "checks": {
+        "additionalProperties": {
+          "type": "string"
+        },
+        "default": {},
+        "title": "Checks",
+        "type": "object"
+      },
+      "check_details": {
+        "additionalProperties": {
+          "type": "string"
+        },
+        "default": {},
+        "title": "Check Details",
+        "type": "object"
+      },
+      "guardrails": {
+        "default": [],
+        "items": {
+          "type": "string"
+        },
+        "title": "Guardrails",
+        "type": "array"
+      },
+      "critic": {
+        "default": {},
+        "title": "Critic",
+        "type": "object"
+      },
+      "confidence": {
+        "default": "low",
+        "title": "Confidence",
+        "type": "string"
+      },
+      "attempts": {
+        "default": 0,
+        "title": "Attempts",
+        "type": "integer"
+      },
+      "model_used": {
+        "default": "",
+        "title": "Model Used",
+        "type": "string"
+      }
+    },
+    "title": "AIFixResponse",
+    "type": "object"
+  }
+}

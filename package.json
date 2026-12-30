@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@splinetool/react-spline": "^4.1.0",
+    "framer-motion": "^12.23.26"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3"
+  }
+}

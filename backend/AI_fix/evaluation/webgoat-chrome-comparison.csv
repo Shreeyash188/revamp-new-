@@ -1,0 +1,53 @@
+﻿row,file,line,severity,rule_hint,baseline_after_retries,baseline_source_contract,first_job,retest_final,final_job_attempts,retest_source_contract,overlap_warning,patch_model,patch_no_new_findings,patch_project_tests,delivered_removal_pass_change
+1,MavenWrapperDownloader.java,92,medium,,patch / removal passed,pass,same as final,patch / timeout,1,pass,,Particle 1,pass,skipped,-1
+2,CryptoIntegrationTest.java,36,medium,,patch / removal passed,pass,same as final,patch / removal passed,2,pass,,DeepSeek V4.1 Flash,pass,skipped,0
+3,CryptoIntegrationTest.java,43,medium,,patch / removal passed,pass,same as final,patch / removal passed,1,pass,,DeepSeek V4.1 Flash,pass,skipped,0
+4,LabelAndHintIntegrationTest.java,174,medium,,patch / removal passed,pass,same as final,patch / removal passed,1,pass,,Particle 1,pass,skipped,0
+5,Assignment5.java,45,high,,patch / removal passed,pass,same as final,patch / removal passed,1,pass,,DeepSeek V4.1 Flash,pass,skipped,0
+6,Assignment5.java,50,high,,patch / removal passed,pass,same as final,patch / removal passed,2,pass,yes,DeepSeek V4.1 Flash,pass,skipped,0
+7,EncodingAssignment.java,39,high,,rule remained,,same as final,edit target absent,3,no result shown,,,,,0
+8,HashingAssignment.java,39,medium,,patch / removal passed,pass,same as final,patch / removal passed,1,pass,,DeepSeek V4.1 Flash,pass,skipped,0
+9,InsecureDeserializationTask.java,43,critical,,patch / removal passed,pass,same as final,patch / removal passed,2,pass,,DeepSeek V4.1 Flash,pass,skipped,0
+10,HijackSessionAssignment.java,70,medium,httpOnly,patch / removal passed,pass,same as final,patch / removal passed,1,pass,yes,Particle 1,pass,skipped,0
+11,HijackSessionAssignment.java,70,medium,sameSite,patch / removal passed,pass,same as final,patch / removal passed,1,pass,,DeepSeek V4.1 Flash,pass,skipped,0
+12,JWTVotesEndpoint.java,121,medium,httpOnly,patch / removal passed,pass,same as final,patch / removal passed,2,pass,,DeepSeek V4.1 Flash,pass,skipped,0
+13,JWTVotesEndpoint.java,121,medium,sameSite,rule remained,,same as final,rule remained,3,pass,,,,,0
+14,JWTVotesEndpoint.java,121,medium,secure,patch / removal passed,pass,same as final,patch / removal passed,1,pass,yes,DeepSeek V4.1 Flash,pass,skipped,0
+15,JWTVotesEndpoint.java,126,medium,httpOnly,patch / removal passed,pass,same as final,patch / removal passed,2,pass,,DeepSeek V4.1 Flash,pass,skipped,0
+16,JWTVotesEndpoint.java,126,medium,sameSite,rule remained,,same as final,new or relocated custom finding,3,pass,,,,,0
+17,JWTVotesEndpoint.java,126,medium,secure,patch / removal passed,pass,same as final,patch / removal passed,1,pass,yes,DeepSeek V4.1 Flash,pass,skipped,0
+18,JWTHeaderJKUEndpoint.java,57,high,,invalid response,,same as final,rule remained,3,pass,,,,,0
+19,SecurityQuestionAssignment.java,81,medium,,rule remained,,same as final,rule remained,3,review required,,,,,0
+20,ProfileUploadRetrieval.java,100,critical,java.lang,patch / removal passed,review required,same as final,patch / removal passed,2,review required,,DeepSeek V4.1 Flash,pass,skipped,0
+21,ProfileUploadRetrieval.java,100,critical,java.servlets,rule remained,,same as final,rule remained,3,review required,,,,,0
+22,SecurePasswordsAssignment.java,79,medium,,invalid response,,same as final,rule remained,3,review required,,,,,0
+23,SecurePasswordsAssignment.java,80,medium,,rule remained,,same as final,rule remained,3,review required,,,,,0
+24,SpoofCookieAssignment.java,60,medium,httpOnly,patch / removal passed,pass,same as final,patch / removal passed,2,pass,,DeepSeek V4.1 Flash,pass,skipped,0
+25,SpoofCookieAssignment.java,60,medium,sameSite,syntax rejected,,same as final,rule remained,2,pass,,,,,0
+26,SpoofCookieAssignment.java,60,medium,secure,patch / removal passed,pass,rate limited,patch / removal passed,1,pass,yes,DeepSeek V4.1 Flash,pass,skipped,0
+27,SpoofCookieAssignment.java,77,medium,httpOnly,patch / removal passed,pass,rate limited,patch / removal passed,2,pass,,DeepSeek V4.1 Flash,pass,skipped,0
+28,SpoofCookieAssignment.java,77,medium,sameSite,rule remained,,same as final,rule remained,3,pass,,,,,0
+29,SqlInjectionChallenge.java,60,high,,patch / removal passed,pass,rate limited,patch / removal passed,1,pass,,DeepSeek V4.1 Flash,pass,skipped,0
+30,SqlInjectionChallenge.java,62,critical,,patch / removal passed,pass,same as final,patch / removal passed,1,pass,,DeepSeek V4.1 Flash,pass,skipped,0
+31,SqlInjectionChallenge.java,62,high,,patch / removal passed,pass,rate limited,patch / removal passed,2,pass,yes,DeepSeek V4.1 Flash,pass,skipped,0
+32,SqlInjectionLesson6b.java,55,medium,,patch / removal passed,pass,same as final,patch / removal passed,2,review required,,DeepSeek V4.1 Flash,pass,skipped,0
+33,SqlInjectionLesson6b.java,59,medium,,patch / removal passed,pass,same as final,patch / removal passed,1,pass,,DeepSeek V4.1 Flash,pass,skipped,0
+34,SqlInjectionLesson10.java,56,high,,patch / removal passed,pass,same as final,patch / removal passed,2,pass,,DeepSeek V4.1 Flash,pass,skipped,0
+35,SqlInjectionLesson5a.java,52,high,,patch / removal passed,pass,same as final,patch / removal passed,3,pass,,DeepSeek V4.1 Flash,pass,skipped,0
+36,SqlInjectionLesson5b.java,69,high,,patch / removal passed,pass,same as final,rule remained,3,pass,,,,,-1
+37,SqlInjectionLesson8.java,62,high,,rule remained,,same as final,rule remained,2,pass,,,,,0
+38,SqlInjectionLesson8.java,142,high,,rule remained,,same as final,patch / removal passed,2,pass,,DeepSeek V4.1 Flash,pass,skipped,1
+39,SqlInjectionLesson9.java,65,high,,patch / removal passed,pass,same as final,patch / removal passed,2,review required,,DeepSeek V4.1 Flash,pass,skipped,0
+40,Servers.java,51,high,,syntax rejected,,rate limited,syntax rejected,3,no result shown,,,,,0
+41,SqlInjectionLesson10b.java,81,medium,,rule remained,,rate limited,rule remained,3,review required,,,,,0
+42,SqlInjectionLesson10b.java,115,medium,,patch / timeout,pass,same as final,patch / removal passed,1,pass,,DeepSeek V4.1 Flash,pass,skipped,1
+43,SSRFTask1.java,47,medium,,patch / timeout,pass,same as final,patch / removal passed,1,pass,,DeepSeek V4.1 Flash,pass,skipped,1
+44,CrossSiteScriptingLesson5a.java,77,medium,,patch / removal passed,pass,same as final,rule remained,3,review required,,,,,-1
+45,CrossSiteScriptingLesson5a.java,82,medium,,patch / timeout,pass,same as final,rule remained,3,review required,,,,,0
+46,CrossSiteScriptingLesson5a.java,89,medium,,patch / timeout,pass,same as final,rule remained,3,review required,,,,,0
+47,Ping.java,32,critical,,patch / removal passed,pass,same as final,patch / removal passed,2,review required,,DeepSeek V4.1 Flash,pass,skipped,0
+48,FileServer.java,79,high,,patch / removal passed,pass,same as final,rule remained,3,pass,,,,,-1
+49,FileServer.java,79,critical,,patch / removal passed,pass,same as final,patch / removal passed,2,pass,,DeepSeek V4.1 Flash,pass,skipped,0
+50,application-webgoat.properties,77,medium,,invalid response,,same as final,invalid response,3,no result shown,,,,,0
+51,ClientSideFiltering.html,96,medium,,patch / skipped,,same as final,patch / removal passed,1,no result shown,,DeepSeek V4.1 Flash,skipped,skipped,1
+52,OpenRedirectRealRedirect.java,18,medium,,patch / removal passed,pass,same as final,patch / removal passed,2,review required,,DeepSeek V4.1 Flash,pass,skipped,0

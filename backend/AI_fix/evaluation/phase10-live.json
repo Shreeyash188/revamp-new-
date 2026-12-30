@@ -1,0 +1,84 @@
+{
+  "mode": "live-synthetic",
+  "approved": false,
+  "controls": [
+    "session_timeout_java",
+    "cache_js",
+    "attempts_ts",
+    "boundary_python"
+  ],
+  "settings": {
+    "temperature": 0,
+    "max_tokens": 1024,
+    "timeout_seconds": 35,
+    "stop_on_transport_failure": true
+  },
+  "results": [
+    {
+      "provider": "Apinex",
+      "model": "free/deepseek-v4.1-flash",
+      "status": "complete",
+      "seconds": [
+        4.06,
+        2.25,
+        4.7,
+        5.53
+      ],
+      "outcomes": [
+        "different",
+        "unmatched",
+        "correct",
+        "correct"
+      ],
+      "cost": null
+    },
+    {
+      "provider": "OpenRouter",
+      "model": "particle-ai/particle-1:free",
+      "status": "http_429",
+      "seconds": [
+        1.33
+      ],
+      "outcomes": [
+        "unavailable"
+      ],
+      "cost": null
+    },
+    {
+      "provider": "Groq",
+      "model": "openai/gpt-oss-120b",
+      "status": "complete",
+      "seconds": [
+        1.12,
+        0.62,
+        0.61,
+        0.75
+      ],
+      "outcomes": [
+        "correct",
+        "correct",
+        "correct",
+        "invalid"
+      ],
+      "cost": null
+    },
+    {
+      "provider": "Inferway",
+      "model": "qwen/qwen4-35b-a3b-uncensored",
+      "status": "complete",
+      "seconds": [
+        5.91,
+        1.33,
+        1.03,
+        20.69
+      ],
+      "outcomes": [
+        "invalid",
+        "correct",
+        "correct",
+        "invalid"
+      ],
+      "cost": null
+    }
+  ]
+}

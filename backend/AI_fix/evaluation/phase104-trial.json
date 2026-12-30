@@ -1,0 +1,144 @@
+[
+  {
+    "provider": "Kitani",
+    "model": "qwen/qwen4-35b-a3b",
+    "rows": [
+      {
+        "category": "session",
+        "matched": true,
+        "status": "unverified",
+        "checks": {
+          "syntax": "pass",
+          "source_contract": "pass",
+          "finding_removed": "pass",
+          "no_new_findings": "pass"
+        },
+        "outcomes": [
+          "passed"
+        ],
+        "http": 200,
+        "seconds": 4.094
+      },
+      {
+        "category": "sort",
+        "matched": true,
+        "status": "unverified",
+        "checks": {
+          "syntax": "pass",
+          "source_contract": "pass",
+          "finding_removed": "pass",
+          "no_new_findings": "pass"
+        },
+        "outcomes": [
+          "passed"
+        ],
+        "http": 200,
+        "seconds": 3.812
+      },
+      {
+        "category": "upload",
+        "matched": false,
+        "status": "unverified",
+        "checks": {
+          "syntax": "pass",
+          "source_contract": "review_required",
+          "finding_removed": "pass",
+          "no_new_findings": "pass"
+        },
+        "outcomes": [
+          "incomplete"
+        ],
+        "http": 200,
+        "seconds": 4.297
+      }
+    ]
+  },
+  {
+    "provider": "Apinex",
+    "model": "free/deepseek-v4.1-flash",
+    "rows": [
+      {
+        "category": "session",
+        "matched": false,
+        "status": "no_fix",
+        "checks": {},
+        "outcomes": [
+          "parse"
+        ],
+        "http": 200,
+        "seconds": 5.766
+      },
+      {
+        "category": "sort",
+        "matched": false,
+        "status": "no_fix",
+        "checks": {},
+        "outcomes": [
+          "parse"
+        ],
+        "http": 200,
+        "seconds": 5.187
+      },
+      {
+        "category": "upload",
+        "matched": false,
+        "status": "no_fix",
+        "checks": {},
+        "outcomes": [
+          "provider"
+        ],
+        "http": "transport",
+        "seconds": 35.0
+      }
+    ]
+  },
+  {
+    "provider": "FreeModel",
+    "model": "gpt-6-luna",
+    "rows": [
+      {
+        "category": "session",
+        "matched": true,
+        "status": "unverified",
+        "checks": {
+          "syntax": "pass",
+          "source_contract": "pass",
+          "finding_removed": "pass",
+          "no_new_findings": "pass"
+        },
+        "outcomes": [
+          "passed"
+        ],
+        "http": 200,
+        "seconds": 3.172
+      },
+      {
+        "category": "sort",
+        "matched": false,
+        "status": "no_fix",
+        "checks": {},
+        "outcomes": [
+          "need_context"
+        ],
+        "http": 200,
+        "seconds": 1.078
+      },
+      {
+        "category": "upload",
+        "matched": false,
+        "status": "unverified",
+        "checks": {
+          "syntax": "pass",
+          "source_contract": "review_required",
+          "finding_removed": "pass",
+          "no_new_findings": "pass"
+        },
+        "outcomes": [
+          "incomplete"
+        ],
+        "http": 200,
+        "seconds": 3.281
+      }
+    ]
+  }
+]

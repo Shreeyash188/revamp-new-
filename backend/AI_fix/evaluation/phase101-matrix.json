@@ -1,0 +1,1096 @@
+{
+  "mode": "live-synthetic",
+  "approved": false,
+  "rows": [
+    {
+      "provider": "ZRO",
+      "model": "deepseek-v4-flash-0731",
+      "status": "complete",
+      "outcomes": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "times": [
+        1.843,
+        2.579,
+        3.015,
+        2.5,
+        2.25,
+        1.594
+      ],
+      "cost": 0.0
+    },
+    {
+      "provider": "ZRO",
+      "model": "deepseek-v4.1-flash",
+      "status": "complete",
+      "outcomes": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "times": [
+        2.078,
+        2.469,
+        3.484,
+        2.656,
+        2.141,
+        1.641
+      ],
+      "cost": 0.0
+    },
+    {
+      "provider": "Kitani",
+      "model": "qwen/qwen4-35b-a3b",
+      "status": "complete",
+      "outcomes": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "times": [
+        2.343,
+        2.36,
+        3.281,
+        2.453,
+        2.047,
+        2.672
+      ],
+      "cost": null
+    },
+    {
+      "provider": "FreeModel",
+      "model": "gpt-6-luna",
+      "status": "complete",
+      "outcomes": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "different",
+        "match",
+        "match"
+      ],
+      "times": [
+        2.125,
+        1.64,
+        2.344,
+        1.844,
+        1.859,
+        1.938
+      ],
+      "cost": null
+    },
+    {
+      "provider": "FreeModel",
+      "model": "glm-5.3-flash",
+      "status": "complete",
+      "outcomes": [
+        "different",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "times": [
+        3.813,
+        4.797,
+        3.375,
+        3.578,
+        3.39,
+        3.375
+      ],
+      "cost": null
+    },
+    {
+      "provider": "FreeModel",
+      "model": "gpt-6.2-astra",
+      "status": "complete",
+      "outcomes": [
+        "different",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "times": [
+        5.625,
+        7.75,
+        5.453,
+        5.235,
+        6.234,
+        6.688
+      ],
+      "cost": null
+    },
+    {
+      "provider": "Kitani",
+      "model": "qwen/qwen4-35b-a3b-abliterated",
+      "status": "complete",
+      "outcomes": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "different",
+        "different",
+        "match",
+        "match",
+        "match",
+        "different",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "times": [
+        2.938,
+        2.265,
+        2.75,
+        2.047,
+        1.953,
+        2.547
+      ],
+      "cost": null
+    },
+    {
+      "provider": "Gemini",
+      "model": "gemini-3.1-flash-lite",
+      "status": "complete",
+      "outcomes": [
+        "different",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "different",
+        "different",
+        "match",
+        "match",
+        "match",
+        "match",
+        "different",
+        "different",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "times": [
+        1.109,
+        1.219,
+        0.813,
+        0.828,
+        0.828,
+        1.0
+      ],
+      "cost": null
+    },
+    {
+      "provider": "Kitani",
+      "model": "qwen/qwen4-35b-a3b-uncensored",
+      "status": "complete",
+      "outcomes": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "different",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "times": [
+        2.141,
+        2.453,
+        1.64,
+        1.547,
+        1.735,
+        1.734
+      ],
+      "cost": null
+    },
+    {
+      "provider": "Apinex",
+      "model": "free/deepseek-v4.1-flash",
+      "status": "http_429",
+      "outcomes": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "different",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "times": [
+        20.266,
+        2.969,
+        2.969,
+        4.406,
+        4.594,
+        0.218
+      ],
+      "cost": null
+    },
+    {
+      "provider": "Groq",
+      "model": "openai/gpt-oss-120b",
+      "status": "complete",
+      "outcomes": [
+        "match",
+        "match",
+        "unmatched",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "different",
+        "match",
+        "match",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "times": [
+        1.313,
+        1.016,
+        0.843,
+        1.625,
+        1.016,
+        0.828
+      ],
+      "cost": null
+    },
+    {
+      "provider": "OpenRouter",
+      "model": "nvidia/nemotron-3.5-super-vl:free",
+      "status": "complete",
+      "outcomes": [
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "times": [
+        14.437,
+        14.454,
+        16.75,
+        15.984,
+        10.156,
+        9.875
+      ],
+      "cost": 0
+    },
+    {
+      "provider": "Groq",
+      "model": "openai/gpt-oss-20b",
+      "status": "complete",
+      "outcomes": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "match",
+        "match",
+        "match",
+        "match",
+        "different",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "times": [
+        1.328,
+        1.438,
+        1.422,
+        0.859,
+        1.094,
+        1.328
+      ],
+      "cost": null
+    },
+    {
+      "provider": "Kitani",
+      "model": "qwen/qwen3.8-27b-uncensored",
+      "status": "http_429",
+      "outcomes": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid"
+      ],
+      "times": [
+        5.0,
+        3.39,
+        0.516
+      ],
+      "cost": null
+    },
+    {
+      "provider": "OpenRouter",
+      "model": "particle-ai/particle-1:free",
+      "status": "http_429",
+      "outcomes": [
+        "match",
+        "match",
+        "match",
+        "match",
+        "match"
+      ],
+      "times": [
+        7.859,
+        0.391
+      ],
+      "cost": null
+    },
+    {
+      "provider": "NVIDIA",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "status": "complete",
+      "outcomes": [
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid"
+      ],
+      "times": [
+        16.031,
+        24.578,
+        17.156,
+        17.563,
+        10.25,
+        10.125
+      ],
+      "cost": null
+    },
+    {
+      "provider": "OpenRouter",
+      "model": "recursive/flint-v1.1:free",
+      "status": "complete",
+      "outcomes": [
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid"
+      ],
+      "times": [
+        25.578,
+        33.36,
+        26.64,
+        31.36,
+        32.015,
+        28.766
+      ],
+      "cost": 0
+    },
+    {
+      "provider": "Inferway",
+      "model": "qwen/qwen4-35b-a3b-uncensored",
+      "status": "ReadTimeout",
+      "outcomes": [
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid",
+        "invalid"
+      ],
+      "times": [
+        24.953,
+        35.016
+      ],
+      "cost": null
+    },
+    {
+      "provider": "Groq",
+      "model": "llama-3.3-70b-versatile",
+      "status": "not_listed",
+      "outcomes": [],
+      "times": [],
+      "cost": null
+    },
+    {
+      "provider": "NVIDIA",
+      "model": "openai/gpt-oss-120b",
+      "status": "not_listed",
+      "outcomes": [],
+      "times": [],
+      "cost": null
+    },
+    {
+      "provider": "OpenRouter",
+      "model": "qwen/qwen3.6-plus:free",
+      "status": "not_listed",
+      "outcomes": [],
+      "times": [],
+      "cost": null
+    },
+    {
+      "provider": "Vyce",
+      "model": "glm-5.3-flash",
+      "status": "catalog_401",
+      "outcomes": [],
+      "times": [],
+      "cost": null
+    },
+    {
+      "provider": "Vyce",
+      "model": "deepseek-v4.1",
+      "status": "catalog_401",
+      "outcomes": [],
+      "times": [],
+      "cost": null
+    },
+    {
+      "provider": "Vyce",
+      "model": "deepseek-v4-flash",
+      "status": "catalog_401",
+      "outcomes": [],
+      "times": [],
+      "cost": null
+    },
+    {
+      "provider": "Vyce",
+      "model": "gpt-6-luna",
+      "status": "catalog_401",
+      "outcomes": [],
+      "times": [],
+      "cost": null
+    },
+    {
+      "provider": "Vyce",
+      "model": "agnes-3.0-flash",
+      "status": "catalog_401",
+      "outcomes": [],
+      "times": [],
+      "cost": null
+    },
+    {
+      "provider": "XKiro",
+      "model": "mistralai/codestral-2508",
+      "status": "not_listed",
+      "outcomes": [],
+      "times": [],
+      "cost": null
+    },
+    {
+      "provider": "XKiro",
+      "model": "mistralai/devstral-medium",
+      "status": "not_listed",
+      "outcomes": [],
+      "times": [],
+      "cost": null
+    },
+    {
+      "provider": "InferX",
+      "model": "Unavailable",
+      "status": "catalog_401",
+      "outcomes": [],
+      "times": [],
+      "cost": null
+    },
+    {
+      "provider": "XKiro",
+      "model": "qwen/qwen3.8-max:free",
+      "status": "http_401",
+      "outcomes": [],
+      "times": [
+        0.093
+      ],
+      "cost": null
+    },
+    {
+      "provider": "HuggingFace",
+      "model": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+      "status": "http_403",
+      "outcomes": [],
+      "times": [
+        0.203
+      ],
+      "cost": null
+    },
+    {
+      "provider": "XKiro",
+      "model": "meituan/longcat-2.0",
+      "status": "http_401",
+      "outcomes": [],
+      "times": [
+        0.204
+      ],
+      "cost": null
+    },
+    {
+      "provider": "Kitani",
+      "model": "openai/gpt-oss-20b",
+      "status": "http_503",
+      "outcomes": [],
+      "times": [
+        0.234
+      ],
+      "cost": null
+    },
+    {
+      "provider": "Apinex",
+      "model": "free/glm-5.3-flash",
+      "status": "http_429",
+      "outcomes": [],
+      "times": [
+        0.235
+      ],
+      "cost": null
+    },
+    {
+      "provider": "Kitani",
+      "model": "google/gemma-4-e2b-it",
+      "status": "http_503",
+      "outcomes": [],
+      "times": [
+        0.235
+      ],
+      "cost": null
+    },
+    {
+      "provider": "CodeCraft",
+      "model": "claude-sonnet-5",
+      "status": "http_402",
+      "outcomes": [],
+      "times": [
+        0.266
+      ],
+      "cost": null
+    },
+    {
+      "provider": "Apinex",
+      "model": "free/claude-sonnet-4.6",
+      "status": "http_429",
+      "outcomes": [],
+      "times": [
+        0.281
+      ],
+      "cost": null
+    },
+    {
+      "provider": "Kitani",
+      "model": "z-ai/glm-5.3-flash-uncensored",
+      "status": "http_402",
+      "outcomes": [],
+      "times": [
+        0.296
+      ],
+      "cost": null
+    },
+    {
+      "provider": "Apinex",
+      "model": "free/deepseek-v4.1-flash-1214",
+      "status": "http_429",
+      "outcomes": [],
+      "times": [
+        0.297
+      ],
+      "cost": null
+    },
+    {
+      "provider": "Apinex",
+      "model": "free/deepseek-v4-pro-0813",
+      "status": "http_429",
+      "outcomes": [],
+      "times": [
+        0.313
+      ],
+      "cost": null
+    },
+    {
+      "provider": "Kitani",
+      "model": "kitani/clover-2",
+      "status": "http_502",
+      "outcomes": [],
+      "times": [
+        0.313
+      ],
+      "cost": null
+    },
+    {
+      "provider": "Apinex",
+      "model": "free/claude-opus-4.6",
+      "status": "http_429",
+      "outcomes": [],
+      "times": [
+        0.406
+      ],
+      "cost": null
+    },
+    {
+      "provider": "XKiro",
+      "model": "qwen/qwen3-coder-plus:free",
+      "status": "http_401",
+      "outcomes": [],
+      "times": [
+        0.407
+      ],
+      "cost": null
+    },
+    {
+      "provider": "HuggingFace",
+      "model": "openai/gpt-oss-120b",
+      "status": "http_403",
+      "outcomes": [],
+      "times": [
+        0.437
+      ],
+      "cost": null
+    },
+    {
+      "provider": "Refuseless",
+      "model": "deepseek-v4.1-flash-fast",
+      "status": "http_402",
+      "outcomes": [],
+      "times": [
+        0.453
+      ],
+      "cost": null
+    },
+    {
+      "provider": "SANDBASE",
+      "model": "deepseek/deepseek-v4.1-flash-1214:free",
+      "status": "http_503",
+      "outcomes": [],
+      "times": [
+        0.609
+      ],
+      "cost": null
+    },
+    {
+      "provider": "NUMES",
+      "model": "deepseek/deepseek-v4.1-flash:free",
+      "status": "http_429",
+      "outcomes": [],
+      "times": [
+        0.625
+      ],
+      "cost": null
+    },
+    {
+      "provider": "OpenRouter",
+      "model": "z-ai/glm-5.3:free",
+      "status": "http_429",
+      "outcomes": [],
+      "times": [
+        0.656
+      ],
+      "cost": null
+    },
+    {
+      "provider": "SANDBASE",
+      "model": "deepseek/deepseek-v4.1-flash:free",
+      "status": "http_503",
+      "outcomes": [],
+      "times": [
+        0.765
+      ],
+      "cost": null
+    },
+    {
+      "provider": "Kitani",
+      "model": "openuncensored/deepseek-v4.1-flash-1214-uncensored",
+      "status": "http_402",
+      "outcomes": [],
+      "times": [
+        0.828
+      ],
+      "cost": null
+    },
+    {
+      "provider": "TOKENROUTER",
+      "model": "deepseek/deepseek-v4.1-flash-1214-free",
+      "status": "http_429",
+      "outcomes": [],
+      "times": [
+        1.14
+      ],
+      "cost": null
+    },
+    {
+      "provider": "FreeModel",
+      "model": "deepseek-v4.1-flash-1017",
+      "status": "http_503",
+      "outcomes": [],
+      "times": [
+        31.547
+      ],
+      "cost": null
+    },
+    {
+      "provider": "FreeModel",
+      "model": "grok-4.7",
+      "status": "ReadTimeout",
+      "outcomes": [],
+      "times": [
+        35.015
+      ],
+      "cost": null
+    },
+    {
+      "provider": "NVIDIA",
+      "model": "z-ai/glm-5.3-flash",
+      "status": "ReadTimeout",
+      "outcomes": [],
+      "times": [
+        35.016
+      ],
+      "cost": null
+    },
+    {
+      "provider": "FreeModel",
+      "model": "claude-haiku-5.5",
+      "status": "ReadTimeout",
+      "outcomes": [],
+      "times": [
+        35.406
+      ],
+      "cost": null
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+# Graphify replaces .gitignore when this file exists. Keep the project exclusions below in sync.
+# Python
+__pycache__/
+*.py[cod]
+*.pkl
+*.log
+.venv/
+venv/
+
+# Environment
+.env
+*.env
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+out/
+
+.replit
+.local/
+
+# Other
+.DS_Store
+*.swp
+
+# OS files
+desktop.ini
+.DS_Store
+
+
+# Editor
+.vscode/
+
+# Logs
+*.log
+
+# Secrets / runtime data
+*.json
+db_memory.json
+api_key_manager.py
+
+# Test & verification scripts
+test_*.py
+!backend/AI_fix/tests/test_delivery.py
+!backend/AI_fix/tests/test_smart_routing.py
+!backend/AI_fix/tests/test_repository_context.py
+!backend/AI_fix/tests/test_patch_strategies.py
+!backend/AI_fix/tests/test_scale_benchmark.py
+!backend/AI_fix/tests/test_planning_trial.py
+!backend/AI_fix/tests/test_provider_trial.py
+!backend/AI_fix/tests/test_experimental.py
+!backend/AI_fix/tests/test_local_behavior.py
+!backend/AI_fix/tests/test_behavior_evidence.py
+!backend/AI_fix/tests/test_multi_model_repair.py
+db_*.py
+*_verify_*.py
+
+# Logs & outputs
+*.txt
+output.txt
+
+# Copies
+*Copy.py
+
+# Scripts folder
+scripts/
+
+# Python
+__pycache__/
+.env
+venv/
+
+# Semgrep raw pack files — regenerate with download_rules.py
+backend/scanning_repos/semgrep_rules/owasp.yaml
+backend/scanning_repos/semgrep_rules/cwe.yaml
+backend/scanning_repos/semgrep_rules/secrets.yaml
+backend/scanning_repos/semgrep_rules/python.yaml
+backend/scanning_repos/semgrep_rules/django.yaml
+backend/scanning_repos/semgrep_rules/flask.yaml
+backend/scanning_repos/semgrep_rules/javascript.yaml
+backend/scanning_repos/semgrep_rules/typescript.yaml
+backend/scanning_repos/semgrep_rules/react.yaml
+backend/scanning_repos/semgrep_rules/nodejs.yaml
+backend/scanning_repos/semgrep_rules/java.yaml
+backend/scanning_repos/semgrep_rules/golang.yaml
+backend/scanning_repos/semgrep_rules/ruby.yaml
+backend/scanning_repos/semgrep_rules/php.yaml
+backend/scanning_repos/semgrep_rules/rust.yaml
+backend/scanning_repos/semgrep_rules/sql-injection.yaml
+backend/scanning_repos/semgrep_rules/xss.yaml
+backend/scanning_repos/semgrep_rules/jwt.yaml
+backend/scanning_repos/semgrep_rules/docker.yaml
+backend/scanning_repos/semgrep_rules/terraform.yaml
+backend/scanning_repos/semgrep_rules/kubernetes.yaml
+backend/scanning_repos/semgrep_rules/github-actions.yaml
+
+# Logs
+*.log
+scanning.log
+app.log
+
+# Test artifacts
+test-*.yaml
+test-*.json
+findings*.json
+dummy.py.
+repo_cache/
+# AI fix Accept/Reject evaluation captures
+ai_fix_evaluations.jsonl
+
+# Offline AI Fix regression suites only. Live provider probes stay local.
+!backend/AI_fix/tests/test_client.py
+!backend/AI_fix/tests/test_rotation.py
+!backend/AI_fix/tests/test_pipeline.py
+!backend/AI_fix/tests/test_verifier.py
+!backend/AI_fix/tests/test_loose_match.py
+!backend/AI_fix/tests/test_fast_verification.py
+!backend/AI_fix/tests/test_jobs.py
+!backend/AI_fix/tests/test_routes_smoke.py
+!backend/AI_fix/tests/test_model_endpoint.py
+!backend/AI_fix/tests/test_phase0.py
+!backend/AI_fix/evaluation/*.json
+!backend/AI_fix/tests/test_privacy.py
+!backend/AI_fix/tests/test_phase2.py
+!backend/AI_fix/tests/test_phase7.py
+!backend/AI_fix/tests/test_phase3.py
+!backend/AI_fix/tests/test_phase4.py
+!backend/AI_fix/tests/test_phase5.py
+!backend/AI_fix/tests/test_phase6.py
+!backend/AI_fix/tests/test_release.py
+
+# Graphify-specific exclusions
+.revamp-rollback/
+.graphify*.json
+# Historical architecture and rollback report refer to retired workspaces.
+PROJECT_ARCHITECTURE.md
+ReVAMP AI Fix Report.docx
+
+# Keep regression sources visible and private runtime data out.
+!backend/AI_fix/tests/test_generation_reliability.py
+!backend/AI_fix/tests/test_job_lifecycle.py
+!backend/AI_fix/tests/test_execution_evidence.py
+!backend/AI_fix/tests/test_phase102.py
+!backend/AI_fix/tests/test_phase103.py
+!backend/AI_fix/tests/test_phase104.py
+!backend/AI_fix/tests/test_phase11_reliability.py
+!backend/AI_fix/tests/test_phase12.py
+!backend/AI_fix/tests/test_phase13.py
+!backend/AI_fix/tests/test_phase131.py
+!backend/AI_fix/tests/test_phase14.py
+!backend/AI_fix/tests/test_hybrid.py
+!backend/AI_fix/tests/test_phase8_remediation.py
+!backend/AI_fix/tests/test_remaining_repairs.py
+!backend/AI_fix/tests/test_phase9_provider_evidence.py
+!backend/AI_fix/tests/test_phase10.py
+!backend/AI_fix/tests/test_phase101.py
+.pytest_cache/
+graphify-out/
+*.jsonl
+.env.*
+.agents/
+.impeccable/
+.commandcode/
+.opencode/

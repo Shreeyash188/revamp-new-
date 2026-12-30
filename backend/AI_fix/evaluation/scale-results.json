@@ -1,0 +1,264 @@
+{
+  "mode": "offline-scripted",
+  "suite": "d8bb2664e393867cdfc97df19437231887dea7345e234ca4a7be2fc363871134",
+  "n": 2100,
+  "totals": {
+    "verified": 1620,
+    "public_unverified": 1860,
+    "backup_calls": 600,
+    "unverified": 240,
+    "no_fix": 240,
+    "public_no_fix": 240,
+    "behavior_mismatches": 60
+  },
+  "regression_patterns": 16,
+  "variants": 60,
+  "by_scenario": {
+    "exact": {
+      "verified": 60,
+      "public_unverified": 60,
+      "backup_calls": 0,
+      "behavior_mismatches": 0,
+      "p95_ms": 23.28
+    },
+    "method": {
+      "verified": 60,
+      "public_unverified": 60,
+      "backup_calls": 0,
+      "behavior_mismatches": 0,
+      "p95_ms": 82.53
+    },
+    "unified_diff": {
+      "verified": 60,
+      "public_unverified": 60,
+      "backup_calls": 0,
+      "behavior_mismatches": 0,
+      "p95_ms": 23.6
+    },
+    "fallback": {
+      "verified": 60,
+      "public_unverified": 60,
+      "backup_calls": 60,
+      "behavior_mismatches": 0,
+      "p95_ms": 100.22
+    },
+    "timeout": {
+      "verified": 60,
+      "public_unverified": 60,
+      "backup_calls": 60,
+      "behavior_mismatches": 0,
+      "p95_ms": 67.94
+    },
+    "retry": {
+      "verified": 60,
+      "public_unverified": 60,
+      "backup_calls": 0,
+      "behavior_mismatches": 0,
+      "p95_ms": 116.6
+    },
+    "multi_file": {
+      "unverified": 60,
+      "public_unverified": 60,
+      "backup_calls": 0,
+      "behavior_mismatches": 0,
+      "p95_ms": 30.54
+    },
+    "multi_retry": {
+      "unverified": 60,
+      "public_unverified": 60,
+      "backup_calls": 0,
+      "behavior_mismatches": 0,
+      "p95_ms": 70.94
+    },
+    "wrong_path": {
+      "no_fix": 60,
+      "public_no_fix": 60,
+      "backup_calls": 0,
+      "behavior_mismatches": 0,
+      "p95_ms": 357.48
+    },
+    "syntax": {
+      "no_fix": 60,
+      "public_no_fix": 60,
+      "backup_calls": 0,
+      "behavior_mismatches": 0,
+      "p95_ms": 1322.54
+    },
+    "stale": {
+      "no_fix": 60,
+      "public_no_fix": 60,
+      "backup_calls": 0,
+      "behavior_mismatches": 0,
+      "p95_ms": 94.75
+    },
+    "partial": {
+      "verified": 60,
+      "public_unverified": 60,
+      "backup_calls": 0,
+      "behavior_mismatches": 60,
+      "p95_ms": 14.0
+    },
+    "setting": {
+      "unverified": 60,
+      "public_unverified": 60,
+      "backup_calls": 0,
+      "behavior_mismatches": 0,
+      "p95_ms": 7.89
+    },
+    "dependency": {
+      "unverified": 60,
+      "public_unverified": 60,
+      "backup_calls": 0,
+      "behavior_mismatches": 0,
+      "p95_ms": 6.91
+    },
+    "downgrade": {
+      "no_fix": 60,
+      "public_no_fix": 60,
+      "backup_calls": 0,
+      "behavior_mismatches": 0,
+      "p95_ms": 4.15
+    },
+    "deterministic": {
+      "verified": 60,
+      "public_unverified": 60,
+      "backup_calls": 0,
+      "behavior_mismatches": 0,
+      "p95_ms": 4.91
+    },
+    "js": {
+      "verified": 60,
+      "public_unverified": 60,
+      "backup_calls": 0,
+      "behavior_mismatches": 0,
+      "p95_ms": 52.79
+    },
+    "ts": {
+      "verified": 60,
+      "public_unverified": 60,
+      "backup_calls": 0,
+      "behavior_mismatches": 0,
+      "p95_ms": 15.3
+    },
+    "java": {
+      "verified": 60,
+      "public_unverified": 60,
+      "backup_calls": 0,
+      "behavior_mismatches": 0,
+      "p95_ms": 13.51
+    },
+    "java-01-exact": {
+      "verified": 60,
+      "public_unverified": 60,
+      "backup_calls": 30,
+      "behavior_mismatches": 0,
+      "p95_ms": 18.03
+    },
+    "java-02-exact": {
+      "verified": 60,
+      "public_unverified": 60,
+      "backup_calls": 30,
+      "behavior_mismatches": 0,
+      "p95_ms": 17.14
+    },
+    "java-03-exact": {
+      "verified": 60,
+      "public_unverified": 60,
+      "backup_calls": 30,
+      "behavior_mismatches": 0,
+      "p95_ms": 17.33
+    },
+    "java-04-exact": {
+      "verified": 60,
+      "public_unverified": 60,
+      "backup_calls": 30,
+      "behavior_mismatches": 0,
+      "p95_ms": 16.78
+    },
+    "java-05-exact": {
+      "verified": 60,
+      "public_unverified": 60,
+      "backup_calls": 30,
+      "behavior_mismatches": 0,
+      "p95_ms": 19.75
+    },
+    "java-06-exact": {
+      "verified": 60,
+      "public_unverified": 60,
+      "backup_calls": 30,
+      "behavior_mismatches": 0,
+      "p95_ms": 27.99
+    },
+    "py-07-exact": {
+      "verified": 60,
+      "public_unverified": 60,
+      "backup_calls": 30,
+      "behavior_mismatches": 0,
+      "p95_ms": 20.34
+    },
+    "py-08-exact": {
+      "verified": 60,
+      "public_unverified": 60,
+      "backup_calls": 30,
+      "behavior_mismatches": 0,
+      "p95_ms": 17.93
+    },
+    "py-09-exact": {
+      "verified": 60,
+      "public_unverified": 60,
+      "backup_calls": 30,
+      "behavior_mismatches": 0,
+      "p95_ms": 21.96
+    },
+    "py-10-exact": {
+      "verified": 60,
+      "public_unverified": 60,
+      "backup_calls": 30,
+      "behavior_mismatches": 0,
+      "p95_ms": 25.25
+    },
+    "js-11-exact": {
+      "verified": 60,
+      "public_unverified": 60,
+      "backup_calls": 30,
+      "behavior_mismatches": 0,
+      "p95_ms": 19.3
+    },
+    "js-12-exact": {
+      "verified": 60,
+      "public_unverified": 60,
+      "backup_calls": 30,
+      "behavior_mismatches": 0,
+      "p95_ms": 19.45
+    },
+    "js-13-exact": {
+      "verified": 60,
+      "public_unverified": 60,
+      "backup_calls": 30,
+      "behavior_mismatches": 0,
+      "p95_ms": 22.5
+    },
+    "ts-14-exact": {
+      "verified": 60,
+      "public_unverified": 60,
+      "backup_calls": 30,
+      "behavior_mismatches": 0,
+      "p95_ms": 21.64
+    },
+    "ts-15-exact": {
+      "verified": 60,
+      "public_unverified": 60,
+      "backup_calls": 30,
+      "behavior_mismatches": 0,
+      "p95_ms": 22.59
+    },
+    "ts-16-exact": {
+      "verified": 60,
+      "public_unverified": 60,
+      "backup_calls": 30,
+      "behavior_mismatches": 0,
+      "p95_ms": 19.34
+    }
+  },
+  "failures": []
+}

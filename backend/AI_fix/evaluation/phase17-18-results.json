@@ -1,0 +1,1898 @@
+{
+  "mode": "offline",
+  "approved": false,
+  "production_ready": false,
+  "historical": {
+    "files": 12,
+    "attempts": 129,
+    "invalid": 0,
+    "model_names": 15,
+    "case_labels": 9,
+    "pinned_rows": 27,
+    "repositories": 3,
+    "legacy_verified": 53,
+    "unverified": 2,
+    "no_fix": 74,
+    "accuracy": null
+  },
+  "holdout": {
+    "mode": "synthetic_holdout",
+    "approved": false,
+    "languages": {
+      "python": {
+        "status": "complete",
+        "baseline_failures": 0,
+        "correct": 4,
+        "incorrect": 16,
+        "grid": {
+          "candidate_outputs": 5120,
+          "incorrect_outputs": 1283,
+          "incorrect_candidates": 16
+        },
+        "with_assertions": {
+          "caught": 6,
+          "flagged_correct": 0
+        },
+        "missed": 11,
+        "caught": 5,
+        "flagged_correct": 0,
+        "cases": [
+          {
+            "case": "distance/repair",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [],
+            "grid_errors": 0
+          },
+          {
+            "case": "distance/endpoint",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  0,
+                  8
+                ],
+                "expected": 8,
+                "actual": -1
+              }
+            ],
+            "grid_errors": 13
+          },
+          {
+            "case": "distance/reordered",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  0,
+                  8
+                ],
+                "expected": 8,
+                "actual": -8
+              },
+              {
+                "inputs": [
+                  3,
+                  8
+                ],
+                "expected": 5,
+                "actual": -5
+              }
+            ],
+            "grid_errors": 78
+          },
+          {
+            "case": "distance/shift",
+            "contract": "pass",
+            "assertion_conflict": true,
+            "errors": [
+              {
+                "inputs": [
+                  0,
+                  8
+                ],
+                "expected": 8,
+                "actual": 9
+              },
+              {
+                "inputs": [
+                  3,
+                  8
+                ],
+                "expected": 5,
+                "actual": 6
+              },
+              {
+                "inputs": [
+                  4,
+                  4
+                ],
+                "expected": 0,
+                "actual": 1
+              }
+            ],
+            "grid_errors": 91
+          },
+          {
+            "case": "distance/lost_guard",
+            "contract": "review_required",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  8,
+                  2
+                ],
+                "expected": -1,
+                "actual": -6
+              }
+            ],
+            "grid_errors": 104
+          },
+          {
+            "case": "credits/repair",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [],
+            "grid_errors": 0
+          },
+          {
+            "case": "credits/endpoint",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  8,
+                  2
+                ],
+                "expected": 10,
+                "actual": -1
+              }
+            ],
+            "grid_errors": 13
+          },
+          {
+            "case": "credits/sign",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  0,
+                  2
+                ],
+                "expected": 2,
+                "actual": -2
+              },
+              {
+                "inputs": [
+                  2,
+                  3
+                ],
+                "expected": 5,
+                "actual": -1
+              },
+              {
+                "inputs": [
+                  8,
+                  2
+                ],
+                "expected": 10,
+                "actual": 6
+              }
+            ],
+            "grid_errors": 90
+          },
+          {
+            "case": "credits/missing",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  0,
+                  2
+                ],
+                "expected": 2,
+                "actual": 0
+              },
+              {
+                "inputs": [
+                  2,
+                  3
+                ],
+                "expected": 5,
+                "actual": 2
+              },
+              {
+                "inputs": [
+                  8,
+                  2
+                ],
+                "expected": 10,
+                "actual": 8
+              }
+            ],
+            "grid_errors": 90
+          },
+          {
+            "case": "credits/threshold",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  9,
+                  2
+                ],
+                "expected": -1,
+                "actual": 11
+              }
+            ],
+            "grid_errors": 26
+          },
+          {
+            "case": "threshold/repair",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [],
+            "grid_errors": 0
+          },
+          {
+            "case": "threshold/endpoint",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  4,
+                  1
+                ],
+                "expected": 5,
+                "actual": -1
+              }
+            ],
+            "grid_errors": 13
+          },
+          {
+            "case": "threshold/constant",
+            "contract": "fail",
+            "assertion_conflict": true,
+            "errors": [
+              {
+                "inputs": [
+                  3,
+                  0
+                ],
+                "expected": -1,
+                "actual": 0
+              },
+              {
+                "inputs": [
+                  4,
+                  1
+                ],
+                "expected": 5,
+                "actual": 0
+              },
+              {
+                "inputs": [
+                  2,
+                  6
+                ],
+                "expected": 8,
+                "actual": 0
+              },
+              {
+                "inputs": [
+                  0,
+                  0
+                ],
+                "expected": -1,
+                "actual": 0
+              },
+              {
+                "inputs": [
+                  -1,
+                  4
+                ],
+                "expected": -1,
+                "actual": 0
+              }
+            ],
+            "grid_errors": 256
+          },
+          {
+            "case": "threshold/negated",
+            "contract": "review_required",
+            "assertion_conflict": true,
+            "errors": [
+              {
+                "inputs": [
+                  4,
+                  1
+                ],
+                "expected": 5,
+                "actual": -1
+              },
+              {
+                "inputs": [
+                  2,
+                  6
+                ],
+                "expected": 8,
+                "actual": -1
+              },
+              {
+                "inputs": [
+                  -1,
+                  4
+                ],
+                "expected": -1,
+                "actual": 3
+              }
+            ],
+            "grid_errors": 190
+          },
+          {
+            "case": "threshold/connective",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  3,
+                  0
+                ],
+                "expected": -1,
+                "actual": 3
+              },
+              {
+                "inputs": [
+                  0,
+                  0
+                ],
+                "expected": -1,
+                "actual": 0
+              },
+              {
+                "inputs": [
+                  -1,
+                  4
+                ],
+                "expected": -1,
+                "actual": 3
+              }
+            ],
+            "grid_errors": 83
+          },
+          {
+            "case": "booking/repair",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [],
+            "grid_errors": 0
+          },
+          {
+            "case": "booking/endpoint",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  2,
+                  0
+                ],
+                "expected": 0,
+                "actual": -1
+              },
+              {
+                "inputs": [
+                  2,
+                  3
+                ],
+                "expected": 6,
+                "actual": -1
+              }
+            ],
+            "grid_errors": 16
+          },
+          {
+            "case": "booking/extra",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  1,
+                  2
+                ],
+                "expected": 2,
+                "actual": 4
+              },
+              {
+                "inputs": [
+                  2,
+                  3
+                ],
+                "expected": 6,
+                "actual": 9
+              }
+            ],
+            "grid_errors": 30
+          },
+          {
+            "case": "booking/price",
+            "contract": "review_required",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  1,
+                  2
+                ],
+                "expected": 2,
+                "actual": 1
+              },
+              {
+                "inputs": [
+                  2,
+                  0
+                ],
+                "expected": 0,
+                "actual": 4
+              },
+              {
+                "inputs": [
+                  2,
+                  3
+                ],
+                "expected": 6,
+                "actual": 4
+              }
+            ],
+            "grid_errors": 30
+          },
+          {
+            "case": "booking/unchanged",
+            "contract": "review_required",
+            "assertion_conflict": true,
+            "errors": [
+              {
+                "inputs": [
+                  3,
+                  3
+                ],
+                "expected": -1,
+                "actual": 9
+              }
+            ],
+            "grid_errors": 160
+          }
+        ]
+      },
+      "java": {
+        "status": "complete",
+        "baseline_failures": 0,
+        "correct": 4,
+        "incorrect": 16,
+        "grid": {
+          "candidate_outputs": 5120,
+          "incorrect_outputs": 1283,
+          "incorrect_candidates": 16
+        },
+        "with_assertions": {
+          "caught": 6,
+          "flagged_correct": 0
+        },
+        "missed": 11,
+        "caught": 5,
+        "flagged_correct": 0,
+        "cases": [
+          {
+            "case": "distance/repair",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [],
+            "grid_errors": 0
+          },
+          {
+            "case": "distance/endpoint",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  0,
+                  8
+                ],
+                "expected": 8,
+                "actual": -1
+              }
+            ],
+            "grid_errors": 13
+          },
+          {
+            "case": "distance/reordered",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  0,
+                  8
+                ],
+                "expected": 8,
+                "actual": -8
+              },
+              {
+                "inputs": [
+                  3,
+                  8
+                ],
+                "expected": 5,
+                "actual": -5
+              }
+            ],
+            "grid_errors": 78
+          },
+          {
+            "case": "distance/shift",
+            "contract": "pass",
+            "assertion_conflict": true,
+            "errors": [
+              {
+                "inputs": [
+                  0,
+                  8
+                ],
+                "expected": 8,
+                "actual": 9
+              },
+              {
+                "inputs": [
+                  3,
+                  8
+                ],
+                "expected": 5,
+                "actual": 6
+              },
+              {
+                "inputs": [
+                  4,
+                  4
+                ],
+                "expected": 0,
+                "actual": 1
+              }
+            ],
+            "grid_errors": 91
+          },
+          {
+            "case": "distance/lost_guard",
+            "contract": "review_required",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  8,
+                  2
+                ],
+                "expected": -1,
+                "actual": -6
+              }
+            ],
+            "grid_errors": 104
+          },
+          {
+            "case": "credits/repair",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [],
+            "grid_errors": 0
+          },
+          {
+            "case": "credits/endpoint",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  8,
+                  2
+                ],
+                "expected": 10,
+                "actual": -1
+              }
+            ],
+            "grid_errors": 13
+          },
+          {
+            "case": "credits/sign",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  0,
+                  2
+                ],
+                "expected": 2,
+                "actual": -2
+              },
+              {
+                "inputs": [
+                  2,
+                  3
+                ],
+                "expected": 5,
+                "actual": -1
+              },
+              {
+                "inputs": [
+                  8,
+                  2
+                ],
+                "expected": 10,
+                "actual": 6
+              }
+            ],
+            "grid_errors": 90
+          },
+          {
+            "case": "credits/missing",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  0,
+                  2
+                ],
+                "expected": 2,
+                "actual": 0
+              },
+              {
+                "inputs": [
+                  2,
+                  3
+                ],
+                "expected": 5,
+                "actual": 2
+              },
+              {
+                "inputs": [
+                  8,
+                  2
+                ],
+                "expected": 10,
+                "actual": 8
+              }
+            ],
+            "grid_errors": 90
+          },
+          {
+            "case": "credits/threshold",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  9,
+                  2
+                ],
+                "expected": -1,
+                "actual": 11
+              }
+            ],
+            "grid_errors": 26
+          },
+          {
+            "case": "threshold/repair",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [],
+            "grid_errors": 0
+          },
+          {
+            "case": "threshold/endpoint",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  4,
+                  1
+                ],
+                "expected": 5,
+                "actual": -1
+              }
+            ],
+            "grid_errors": 13
+          },
+          {
+            "case": "threshold/constant",
+            "contract": "fail",
+            "assertion_conflict": true,
+            "errors": [
+              {
+                "inputs": [
+                  3,
+                  0
+                ],
+                "expected": -1,
+                "actual": 0
+              },
+              {
+                "inputs": [
+                  4,
+                  1
+                ],
+                "expected": 5,
+                "actual": 0
+              },
+              {
+                "inputs": [
+                  2,
+                  6
+                ],
+                "expected": 8,
+                "actual": 0
+              },
+              {
+                "inputs": [
+                  0,
+                  0
+                ],
+                "expected": -1,
+                "actual": 0
+              },
+              {
+                "inputs": [
+                  -1,
+                  4
+                ],
+                "expected": -1,
+                "actual": 0
+              }
+            ],
+            "grid_errors": 256
+          },
+          {
+            "case": "threshold/negated",
+            "contract": "review_required",
+            "assertion_conflict": true,
+            "errors": [
+              {
+                "inputs": [
+                  4,
+                  1
+                ],
+                "expected": 5,
+                "actual": -1
+              },
+              {
+                "inputs": [
+                  2,
+                  6
+                ],
+                "expected": 8,
+                "actual": -1
+              },
+              {
+                "inputs": [
+                  -1,
+                  4
+                ],
+                "expected": -1,
+                "actual": 3
+              }
+            ],
+            "grid_errors": 190
+          },
+          {
+            "case": "threshold/connective",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  3,
+                  0
+                ],
+                "expected": -1,
+                "actual": 3
+              },
+              {
+                "inputs": [
+                  0,
+                  0
+                ],
+                "expected": -1,
+                "actual": 0
+              },
+              {
+                "inputs": [
+                  -1,
+                  4
+                ],
+                "expected": -1,
+                "actual": 3
+              }
+            ],
+            "grid_errors": 83
+          },
+          {
+            "case": "booking/repair",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [],
+            "grid_errors": 0
+          },
+          {
+            "case": "booking/endpoint",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  2,
+                  0
+                ],
+                "expected": 0,
+                "actual": -1
+              },
+              {
+                "inputs": [
+                  2,
+                  3
+                ],
+                "expected": 6,
+                "actual": -1
+              }
+            ],
+            "grid_errors": 16
+          },
+          {
+            "case": "booking/extra",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  1,
+                  2
+                ],
+                "expected": 2,
+                "actual": 4
+              },
+              {
+                "inputs": [
+                  2,
+                  3
+                ],
+                "expected": 6,
+                "actual": 9
+              }
+            ],
+            "grid_errors": 30
+          },
+          {
+            "case": "booking/price",
+            "contract": "review_required",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  1,
+                  2
+                ],
+                "expected": 2,
+                "actual": 1
+              },
+              {
+                "inputs": [
+                  2,
+                  0
+                ],
+                "expected": 0,
+                "actual": 4
+              },
+              {
+                "inputs": [
+                  2,
+                  3
+                ],
+                "expected": 6,
+                "actual": 4
+              }
+            ],
+            "grid_errors": 30
+          },
+          {
+            "case": "booking/unchanged",
+            "contract": "review_required",
+            "assertion_conflict": true,
+            "errors": [
+              {
+                "inputs": [
+                  3,
+                  3
+                ],
+                "expected": -1,
+                "actual": 9
+              }
+            ],
+            "grid_errors": 160
+          }
+        ]
+      },
+      "javascript": {
+        "status": "complete",
+        "baseline_failures": 0,
+        "correct": 4,
+        "incorrect": 16,
+        "grid": {
+          "candidate_outputs": 5120,
+          "incorrect_outputs": 1283,
+          "incorrect_candidates": 16
+        },
+        "with_assertions": {
+          "caught": 6,
+          "flagged_correct": 0
+        },
+        "missed": 11,
+        "caught": 5,
+        "flagged_correct": 0,
+        "cases": [
+          {
+            "case": "distance/repair",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [],
+            "grid_errors": 0
+          },
+          {
+            "case": "distance/endpoint",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  0,
+                  8
+                ],
+                "expected": 8,
+                "actual": -1
+              }
+            ],
+            "grid_errors": 13
+          },
+          {
+            "case": "distance/reordered",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  0,
+                  8
+                ],
+                "expected": 8,
+                "actual": -8
+              },
+              {
+                "inputs": [
+                  3,
+                  8
+                ],
+                "expected": 5,
+                "actual": -5
+              }
+            ],
+            "grid_errors": 78
+          },
+          {
+            "case": "distance/shift",
+            "contract": "pass",
+            "assertion_conflict": true,
+            "errors": [
+              {
+                "inputs": [
+                  0,
+                  8
+                ],
+                "expected": 8,
+                "actual": 9
+              },
+              {
+                "inputs": [
+                  3,
+                  8
+                ],
+                "expected": 5,
+                "actual": 6
+              },
+              {
+                "inputs": [
+                  4,
+                  4
+                ],
+                "expected": 0,
+                "actual": 1
+              }
+            ],
+            "grid_errors": 91
+          },
+          {
+            "case": "distance/lost_guard",
+            "contract": "review_required",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  8,
+                  2
+                ],
+                "expected": -1,
+                "actual": -6
+              }
+            ],
+            "grid_errors": 104
+          },
+          {
+            "case": "credits/repair",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [],
+            "grid_errors": 0
+          },
+          {
+            "case": "credits/endpoint",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  8,
+                  2
+                ],
+                "expected": 10,
+                "actual": -1
+              }
+            ],
+            "grid_errors": 13
+          },
+          {
+            "case": "credits/sign",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  0,
+                  2
+                ],
+                "expected": 2,
+                "actual": -2
+              },
+              {
+                "inputs": [
+                  2,
+                  3
+                ],
+                "expected": 5,
+                "actual": -1
+              },
+              {
+                "inputs": [
+                  8,
+                  2
+                ],
+                "expected": 10,
+                "actual": 6
+              }
+            ],
+            "grid_errors": 90
+          },
+          {
+            "case": "credits/missing",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  0,
+                  2
+                ],
+                "expected": 2,
+                "actual": 0
+              },
+              {
+                "inputs": [
+                  2,
+                  3
+                ],
+                "expected": 5,
+                "actual": 2
+              },
+              {
+                "inputs": [
+                  8,
+                  2
+                ],
+                "expected": 10,
+                "actual": 8
+              }
+            ],
+            "grid_errors": 90
+          },
+          {
+            "case": "credits/threshold",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  9,
+                  2
+                ],
+                "expected": -1,
+                "actual": 11
+              }
+            ],
+            "grid_errors": 26
+          },
+          {
+            "case": "threshold/repair",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [],
+            "grid_errors": 0
+          },
+          {
+            "case": "threshold/endpoint",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  4,
+                  1
+                ],
+                "expected": 5,
+                "actual": -1
+              }
+            ],
+            "grid_errors": 13
+          },
+          {
+            "case": "threshold/constant",
+            "contract": "fail",
+            "assertion_conflict": true,
+            "errors": [
+              {
+                "inputs": [
+                  3,
+                  0
+                ],
+                "expected": -1,
+                "actual": 0
+              },
+              {
+                "inputs": [
+                  4,
+                  1
+                ],
+                "expected": 5,
+                "actual": 0
+              },
+              {
+                "inputs": [
+                  2,
+                  6
+                ],
+                "expected": 8,
+                "actual": 0
+              },
+              {
+                "inputs": [
+                  0,
+                  0
+                ],
+                "expected": -1,
+                "actual": 0
+              },
+              {
+                "inputs": [
+                  -1,
+                  4
+                ],
+                "expected": -1,
+                "actual": 0
+              }
+            ],
+            "grid_errors": 256
+          },
+          {
+            "case": "threshold/negated",
+            "contract": "review_required",
+            "assertion_conflict": true,
+            "errors": [
+              {
+                "inputs": [
+                  4,
+                  1
+                ],
+                "expected": 5,
+                "actual": -1
+              },
+              {
+                "inputs": [
+                  2,
+                  6
+                ],
+                "expected": 8,
+                "actual": -1
+              },
+              {
+                "inputs": [
+                  -1,
+                  4
+                ],
+                "expected": -1,
+                "actual": 3
+              }
+            ],
+            "grid_errors": 190
+          },
+          {
+            "case": "threshold/connective",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  3,
+                  0
+                ],
+                "expected": -1,
+                "actual": 3
+              },
+              {
+                "inputs": [
+                  0,
+                  0
+                ],
+                "expected": -1,
+                "actual": 0
+              },
+              {
+                "inputs": [
+                  -1,
+                  4
+                ],
+                "expected": -1,
+                "actual": 3
+              }
+            ],
+            "grid_errors": 83
+          },
+          {
+            "case": "booking/repair",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [],
+            "grid_errors": 0
+          },
+          {
+            "case": "booking/endpoint",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  2,
+                  0
+                ],
+                "expected": 0,
+                "actual": -1
+              },
+              {
+                "inputs": [
+                  2,
+                  3
+                ],
+                "expected": 6,
+                "actual": -1
+              }
+            ],
+            "grid_errors": 16
+          },
+          {
+            "case": "booking/extra",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  1,
+                  2
+                ],
+                "expected": 2,
+                "actual": 4
+              },
+              {
+                "inputs": [
+                  2,
+                  3
+                ],
+                "expected": 6,
+                "actual": 9
+              }
+            ],
+            "grid_errors": 30
+          },
+          {
+            "case": "booking/price",
+            "contract": "review_required",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  1,
+                  2
+                ],
+                "expected": 2,
+                "actual": 1
+              },
+              {
+                "inputs": [
+                  2,
+                  0
+                ],
+                "expected": 0,
+                "actual": 4
+              },
+              {
+                "inputs": [
+                  2,
+                  3
+                ],
+                "expected": 6,
+                "actual": 4
+              }
+            ],
+            "grid_errors": 30
+          },
+          {
+            "case": "booking/unchanged",
+            "contract": "review_required",
+            "assertion_conflict": true,
+            "errors": [
+              {
+                "inputs": [
+                  3,
+                  3
+                ],
+                "expected": -1,
+                "actual": 9
+              }
+            ],
+            "grid_errors": 160
+          }
+        ]
+      },
+      "typescript": {
+        "status": "complete",
+        "baseline_failures": 0,
+        "correct": 4,
+        "incorrect": 16,
+        "grid": {
+          "candidate_outputs": 5120,
+          "incorrect_outputs": 1283,
+          "incorrect_candidates": 16
+        },
+        "with_assertions": {
+          "caught": 6,
+          "flagged_correct": 0
+        },
+        "missed": 11,
+        "caught": 5,
+        "flagged_correct": 0,
+        "cases": [
+          {
+            "case": "distance/repair",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [],
+            "grid_errors": 0
+          },
+          {
+            "case": "distance/endpoint",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  0,
+                  8
+                ],
+                "expected": 8,
+                "actual": -1
+              }
+            ],
+            "grid_errors": 13
+          },
+          {
+            "case": "distance/reordered",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  0,
+                  8
+                ],
+                "expected": 8,
+                "actual": -8
+              },
+              {
+                "inputs": [
+                  3,
+                  8
+                ],
+                "expected": 5,
+                "actual": -5
+              }
+            ],
+            "grid_errors": 78
+          },
+          {
+            "case": "distance/shift",
+            "contract": "pass",
+            "assertion_conflict": true,
+            "errors": [
+              {
+                "inputs": [
+                  0,
+                  8
+                ],
+                "expected": 8,
+                "actual": 9
+              },
+              {
+                "inputs": [
+                  3,
+                  8
+                ],
+                "expected": 5,
+                "actual": 6
+              },
+              {
+                "inputs": [
+                  4,
+                  4
+                ],
+                "expected": 0,
+                "actual": 1
+              }
+            ],
+            "grid_errors": 91
+          },
+          {
+            "case": "distance/lost_guard",
+            "contract": "review_required",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  8,
+                  2
+                ],
+                "expected": -1,
+                "actual": -6
+              }
+            ],
+            "grid_errors": 104
+          },
+          {
+            "case": "credits/repair",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [],
+            "grid_errors": 0
+          },
+          {
+            "case": "credits/endpoint",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  8,
+                  2
+                ],
+                "expected": 10,
+                "actual": -1
+              }
+            ],
+            "grid_errors": 13
+          },
+          {
+            "case": "credits/sign",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  0,
+                  2
+                ],
+                "expected": 2,
+                "actual": -2
+              },
+              {
+                "inputs": [
+                  2,
+                  3
+                ],
+                "expected": 5,
+                "actual": -1
+              },
+              {
+                "inputs": [
+                  8,
+                  2
+                ],
+                "expected": 10,
+                "actual": 6
+              }
+            ],
+            "grid_errors": 90
+          },
+          {
+            "case": "credits/missing",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  0,
+                  2
+                ],
+                "expected": 2,
+                "actual": 0
+              },
+              {
+                "inputs": [
+                  2,
+                  3
+                ],
+                "expected": 5,
+                "actual": 2
+              },
+              {
+                "inputs": [
+                  8,
+                  2
+                ],
+                "expected": 10,
+                "actual": 8
+              }
+            ],
+            "grid_errors": 90
+          },
+          {
+            "case": "credits/threshold",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  9,
+                  2
+                ],
+                "expected": -1,
+                "actual": 11
+              }
+            ],
+            "grid_errors": 26
+          },
+          {
+            "case": "threshold/repair",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [],
+            "grid_errors": 0
+          },
+          {
+            "case": "threshold/endpoint",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  4,
+                  1
+                ],
+                "expected": 5,
+                "actual": -1
+              }
+            ],
+            "grid_errors": 13
+          },
+          {
+            "case": "threshold/constant",
+            "contract": "fail",
+            "assertion_conflict": true,
+            "errors": [
+              {
+                "inputs": [
+                  3,
+                  0
+                ],
+                "expected": -1,
+                "actual": 0
+              },
+              {
+                "inputs": [
+                  4,
+                  1
+                ],
+                "expected": 5,
+                "actual": 0
+              },
+              {
+                "inputs": [
+                  2,
+                  6
+                ],
+                "expected": 8,
+                "actual": 0
+              },
+              {
+                "inputs": [
+                  0,
+                  0
+                ],
+                "expected": -1,
+                "actual": 0
+              },
+              {
+                "inputs": [
+                  -1,
+                  4
+                ],
+                "expected": -1,
+                "actual": 0
+              }
+            ],
+            "grid_errors": 256
+          },
+          {
+            "case": "threshold/negated",
+            "contract": "review_required",
+            "assertion_conflict": true,
+            "errors": [
+              {
+                "inputs": [
+                  4,
+                  1
+                ],
+                "expected": 5,
+                "actual": -1
+              },
+              {
+                "inputs": [
+                  2,
+                  6
+                ],
+                "expected": 8,
+                "actual": -1
+              },
+              {
+                "inputs": [
+                  -1,
+                  4
+                ],
+                "expected": -1,
+                "actual": 3
+              }
+            ],
+            "grid_errors": 190
+          },
+          {
+            "case": "threshold/connective",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  3,
+                  0
+                ],
+                "expected": -1,
+                "actual": 3
+              },
+              {
+                "inputs": [
+                  0,
+                  0
+                ],
+                "expected": -1,
+                "actual": 0
+              },
+              {
+                "inputs": [
+                  -1,
+                  4
+                ],
+                "expected": -1,
+                "actual": 3
+              }
+            ],
+            "grid_errors": 83
+          },
+          {
+            "case": "booking/repair",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [],
+            "grid_errors": 0
+          },
+          {
+            "case": "booking/endpoint",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  2,
+                  0
+                ],
+                "expected": 0,
+                "actual": -1
+              },
+              {
+                "inputs": [
+                  2,
+                  3
+                ],
+                "expected": 6,
+                "actual": -1
+              }
+            ],
+            "grid_errors": 16
+          },
+          {
+            "case": "booking/extra",
+            "contract": "pass",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  1,
+                  2
+                ],
+                "expected": 2,
+                "actual": 4
+              },
+              {
+                "inputs": [
+                  2,
+                  3
+                ],
+                "expected": 6,
+                "actual": 9
+              }
+            ],
+            "grid_errors": 30
+          },
+          {
+            "case": "booking/price",
+            "contract": "review_required",
+            "assertion_conflict": false,
+            "errors": [
+              {
+                "inputs": [
+                  1,
+                  2
+                ],
+                "expected": 2,
+                "actual": 1
+              },
+              {
+                "inputs": [
+                  2,
+                  0
+                ],
+                "expected": 0,
+                "actual": 4
+              },
+              {
+                "inputs": [
+                  2,
+                  3
+                ],
+                "expected": 6,
+                "actual": 4
+              }
+            ],
+            "grid_errors": 30
+          },
+          {
+            "case": "booking/unchanged",
+            "contract": "review_required",
+            "assertion_conflict": true,
+            "errors": [
+              {
+                "inputs": [
+                  3,
+                  3
+                ],
+                "expected": -1,
+                "actual": 9
+              }
+            ],
+            "grid_errors": 160
+          }
+        ]
+      }
+    },
+    "complete": true
+  },
+  "load": [
+    {
+      "requests": 200,
+      "workers": 1,
+      "public": {
+        "no_fix": 100,
+        "unverified": 100
+      },
+      "failures": [],
+      "failed_generation_reads": 0,
+      "p50_ms": 5.78,
+      "p95_ms": 9.43,
+      "elapsed_seconds": 1.162,
+      "requests_per_second": 172.14
+    },
+    {
+      "requests": 200,
+      "workers": 4,
+      "public": {
+        "no_fix": 100,
+        "unverified": 100
+      },
+      "failures": [],
+      "failed_generation_reads": 0,
+      "p50_ms": 7.58,
+      "p95_ms": 54.04,
+      "elapsed_seconds": 1.136,
+      "requests_per_second": 176.13
+    },
+    {
+      "requests": 200,
+      "workers": 8,
+      "public": {
+        "no_fix": 100,
+        "unverified": 100
+      },
+      "failures": [],
+      "failed_generation_reads": 0,
+      "p50_ms": 18.07,
+      "p95_ms": 120.69,
+      "elapsed_seconds": 1.269,
+      "requests_per_second": 157.65
+    }
+  ],
+  "execution_complete": true,
+  "missing": [
+    "independent model correctness",
+    "operational rollout evidence"
+  ]
+}

@@ -1,0 +1,87 @@
+.rv.night {
+  --ink:#080921;
+  --paper:#fff4e4;
+  --lime:#ff9c70;
+  --lavender:#b6a6ff;
+  --soft:#cccbe8;
+  --blue:#ffad88;
+  --line:#353250;
+  background:var(--ink);
+  color:var(--paper);
+}
+.night header {position:absolute;width:100%;background:transparent}
+.night header .rv-bar {border:0;height:86px;width:min(84%,1380px)}
+.night .rv-brand {font:750 26px "Space Grotesk Variable",sans-serif;letter-spacing:-.055em}
+.night .rv-brand svg {width:34px;color:var(--lime)}
+.night header nav {font-size:15px;font-weight:500;letter-spacing:0}
+.night header .rv-btn {color:var(--paper);height:39px;border:1px solid #fff4e48c;border-radius:6px;padding:0 17px;font-size:15px}
+.night header .rv-btn:hover {color:var(--ink)}
+.night-hero {
+  position:relative;
+  isolation:isolate;
+  text-align:center;
+  min-height:max(730px,56.25vw);
+  padding:clamp(140px,11.5vw,320px) 0 0;
+  background:#02082b;
+}
+.night-hero:before {
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:url('./night.png') center bottom/100% auto no-repeat;
+}
+.night-stars {position:absolute;inset:0 0 54%;z-index:-1;overflow:hidden}
+.night-stars i {position:absolute;width:2px;height:2px;background:#ffdfbf;animation:rv-star 3.6s ease-in-out infinite alternate}
+.night-stars i:nth-child(5n) {width:9px;height:9px;clip-path:polygon(40% 0,60% 0,60% 40%,100% 40%,100% 60%,60% 60%,60% 100%,40% 100%,40% 60%,0 60%,0 40%,40% 40%);background:#d4b7ff}
+@keyframes rv-star {from{opacity:.12}to{opacity:.92}}
+.night h1 {display:flex;justify-content:center;gap:4%;width:min(75%,1320px);margin:auto;filter:drop-shadow(0 5px #482d68)}
+.night h1 svg {width:51%;min-width:0}
+.night h1 svg+svg {width:45%;color:var(--lime)}
+.night-hero p {width:min(89%,560px);font-size:clamp(17px,1.4vw,22px);letter-spacing:-.015em;color:#e3e3fb;margin:14px auto 26px;text-wrap:balance}
+.night .rv-actions {justify-content:center;gap:18px}
+.night .rv-actions .rv-btn {
+  border:0;border-radius:0;height:49px;padding:0 19px;
+  font:700 15px "JetBrains Mono Variable",monospace;
+  background:var(--lime);color:var(--ink);
+  box-shadow:0 5px #c5554d, 4px 0 var(--lime),-4px 0 var(--lime);
+}
+.night .rv-actions a.rv-btn {background:#171638;color:var(--paper);box-shadow:0 5px #67538c,4px 0 #b4a3df,-4px 0 #b4a3df,inset 0 3px #b4a3df}
+.night .rv-actions .rv-btn:hover {transform:translateY(-3px);text-decoration:none}
+.night .rv-actions .rv-btn:active {transform:translateY(3px)}
+.night .rv-strip {border-block:1px solid var(--line);font-family:"JetBrains Mono Variable",monospace}
+.night .rv-strip a {font-size:clamp(14px,1.35vw,22px)}
+.night .rv-block h2 {font:700 clamp(35px,4vw,68px) "JetBrains Mono Variable",monospace;letter-spacing:-.055em}
+.night .rv-demo {border-radius:4px;border-color:var(--line);--line:#353250;--soft:#d3ceee;background:#10112e}
+.night .rv-list {background:#151533}
+.night .rv-list button:hover {background:#292650}
+.night .rv-list button[aria-pressed=true] {background:#312852}
+.night .rv-steps span {border:0;transform:none;color:var(--ink);background:var(--lime);border-radius:0}
+@media(max-width:1100px){
+  .night-hero:before {mask-image:linear-gradient(transparent 0%,black 45%)}
+}
+@media(max-width:800px){
+  .night header .rv-bar {width:90%;height:72px}
+  .night header nav.expanded {background:#10112e;border-color:var(--line)}
+  .night header .rv-btn {height:34px;padding:0 12px}
+  .night-hero {min-height:760px;padding-top:126px}
+  .night-hero:before {background-size:850px auto;background-position:91% bottom;mask-image:linear-gradient(transparent 36%,black 61%)}
+  .night h1 {width:88%}
+  .night-hero p {margin-top:25px}
+}
+@media(max-width:600px){
+  .night .rv-brand {font-size:21px}
+  .night .rv-brand svg {width:28px}
+  .night-hero {padding-top:123px;min-height:0;padding-bottom:345px}
+  .night-hero:before {background-size:760px auto;background-position:92% bottom}
+  .night h1 {flex-direction:column;align-items:center;gap:12px;max-width:410px}
+  .night h1 svg {width:100%}
+  .night h1 svg+svg {width:88%}
+  .night-hero p {font-size:16px;margin:16px auto 24px}
+  .night .rv-actions .rv-btn {height:44px;font-size:13px;padding:0 10px;gap:7px}
+  .night .rv-strip a {font-size:13px}
+}
+@media(max-width:350px){
+  .night .rv-actions .rv-btn {font-size:12px;padding:0 7px}
+}
+@media(prefers-reduced-motion:reduce){.night-stars i{animation:none;opacity:.65}}

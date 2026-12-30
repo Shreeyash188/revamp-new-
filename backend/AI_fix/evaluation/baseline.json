@@ -1,0 +1,45 @@
+{
+  "base_commit": "63938d7f16b6ce7868f1a96a3edc2466669d7701",
+  "scope": "local working tree with uncommitted changes",
+  "ai_fix_build": "c6f8a7a2aa86acb5",
+  "rules": {
+    "custom": "4966b5c5d34cb47a",
+    "templates": "d082e65838824924",
+    "66810f862c120317": "8ee587ca792aeb38",
+    "088b212c6686667f": "2666e4fb4084e29a",
+    "06e08438e1e868d3": "876b301fc39fd09b",
+    "35b378d518427bfb": "e56dfd3c9f672c91",
+    "0236ea8755b2c902": "643cc834166d77b6",
+    "f0f8dddc96508ae7": "c059a9422f1e3351",
+    "6eac8185260d069c": "dcdc6b78f3915017",
+    "3536463daf2ec854": "fdd62bf23db3d848",
+    "33e07fe4a12a7dca": "d1d9c74e1d254335"
+  },
+  "provider": "b58f34f98ed2658f",
+  "groq": false,
+  "models": [
+    "4d43bb0a4907c4de",
+    "0d8724178b098d01",
+    "15bdae0c75666668"
+  ],
+  "groq_fallback": null,
+  "rotation": false,
+  "external_scanner": true,
+  "limits": {
+    "timeout_s": 120,
+    "cooldown_s": 90,
+    "fallback_timeout_s": null,
+    "fallback_cooldown_s": null,
+    "per_finding": 30,
+    "per_user_min": 60,
+    "min_interval_s": 0.0,
+    "repairs": 1,
+    "temperature": 0.1,
+    "max_tokens": 8192
+  },
+  "known_models": {
+    "4d43bb0a4907c4de": "claude-haiku-5.5",
+    "0d8724178b098d01": "glm-5.3-flash",
+    "15bdae0c75666668": "deepseek-v4.1-flash-1017"
+  }
+}
